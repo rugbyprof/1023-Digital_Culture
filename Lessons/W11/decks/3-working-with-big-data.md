@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / BIG DATA 3 OF 3
+### BIG DATA 3 OF 3
 
 ## Working with big data
 

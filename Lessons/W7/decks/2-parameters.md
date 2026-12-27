@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / FUNCTIONS 2 OF 3
+### FUNCTIONS 2 OF 3
 
 ## Parameters and arguments
 

@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / BIG DATA 2 OF 3
+### BIG DATA 2 OF 3
 
 ## How big data is used
 

@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / CYBERSECURITY 1 OF 3
+### CYBERSECURITY 1 OF 3
 
 ## What are we protecting?
 

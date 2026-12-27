@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / LOGIC AND CONDITIONALS 2 OF 3
+### LOGIC AND CONDITIONALS 2 OF 3
 
 ## Making decisions
 

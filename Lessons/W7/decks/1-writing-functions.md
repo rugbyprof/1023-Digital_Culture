@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / FUNCTIONS 1 OF 3
+### FUNCTIONS 1 OF 3
 
 ## Writing functions
 

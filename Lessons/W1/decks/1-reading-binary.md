@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / NUMBER CONVERSIONS 1 OF 4
+### NUMBER CONVERSIONS 1 OF 4
 
 ## Reading binary
 

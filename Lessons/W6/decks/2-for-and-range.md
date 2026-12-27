@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / LOOPS 2 OF 4
+### LOOPS 2 OF 4
 
 ## For loops and range
 

@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / INTRO TO PYTHON 2 OF 3
+### INTRO TO PYTHON 2 OF 3
 
 ## Variables and input
 

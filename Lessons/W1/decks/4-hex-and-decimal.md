@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / NUMBER CONVERSIONS 4 OF 4
+### NUMBER CONVERSIONS 4 OF 4
 
 ## Hex and decimal
 

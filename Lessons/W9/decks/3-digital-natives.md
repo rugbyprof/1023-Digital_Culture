@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / CULTURES AND TECHNOLOGY 3 OF 3
+### CULTURES AND TECHNOLOGY 3 OF 3
 
 ## Digital natives, and the future
 

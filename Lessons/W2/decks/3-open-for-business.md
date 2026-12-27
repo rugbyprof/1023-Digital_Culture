@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / HISTORY OF COMPUTING 3 OF 4
+### HISTORY OF COMPUTING 3 OF 4
 
 ## Open for business
 
