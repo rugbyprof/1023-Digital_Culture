@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 324" width="1168" height="324" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">1101 in base 2</title><desc id="d">Digits 1 1 0 1. Place values 8, 4, 2, 1. Worth 8, 4, 0, 1. Total 13.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="324" fill="#fff"/>
+<text x="190" y="54" font-size="22" fill="#455968" text-anchor="end" font-weight="700">Place value</text>
+<rect x="210" y="10" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="295" y="55" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">8</text>
+<rect x="390" y="10" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="475" y="55" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">4</text>
+<rect x="570" y="10" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="655" y="55" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">2</text>
+<rect x="750" y="10" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="835" y="55" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
+<text x="190" y="138" font-size="22" fill="#455968" text-anchor="end" font-weight="700">Digit</text>
+<rect x="210" y="94" width="170" height="68" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="295" y="139" font-size="34" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
+<rect x="390" y="94" width="170" height="68" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="475" y="139" font-size="34" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
+<rect x="570" y="94" width="170" height="68" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="655" y="139" font-size="34" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<rect x="750" y="94" width="170" height="68" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="835" y="139" font-size="34" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
+<text x="190" y="222" font-size="22" fill="#455968" text-anchor="end" font-weight="700">Worth</text>
+<rect x="210" y="178" width="170" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="295" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">8</text>
+<rect x="390" y="178" width="170" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="475" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">4</text>
+<rect x="570" y="178" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="655" y="223" font-size="26" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<rect x="750" y="178" width="170" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="835" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
+<text x="210" y="304" font-size="34" fill="#79032b" text-anchor="start" font-weight="700">8 + 4 + 0 + 1  =  13</text>
+</svg>

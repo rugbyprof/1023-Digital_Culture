@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 218" width="1168" height="218" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Dividing 3963 by 16</title><desc id="d">3963 divided by 16 is 247, remainder 11. 247 divided by 16 is 15, remainder 7. 15 divided by 16 is 0, remainder 15. Read the remainders from bottom to top: F7B.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="218" fill="#fff"/>
+<text x="180" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Divide</text>
+<text x="430" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Whole part</text>
+<text x="640" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Remainder</text>
+<text x="810" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Hex digit</text>
+<rect x="60" y="42" width="240" height="46" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="180" y="74" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">3963 ÷ 16</text>
+<rect x="360" y="42" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="430" y="74" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">247</text>
+<rect x="570" y="42" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="640" y="74" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">11</text>
+<rect x="740" y="42" width="140" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="810" y="74" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">B</text>
+<rect x="60" y="98" width="240" height="46" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="180" y="130" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">247 ÷ 16</text>
+<rect x="360" y="98" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="430" y="130" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">15</text>
+<rect x="570" y="98" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="640" y="130" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">7</text>
+<rect x="740" y="98" width="140" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="810" y="130" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">7</text>
+<rect x="60" y="154" width="240" height="46" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="180" y="186" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">15 ÷ 16</text>
+<rect x="360" y="154" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="430" y="186" font-size="25" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<rect x="570" y="154" width="140" height="46" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="640" y="186" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">15</text>
+<rect x="740" y="154" width="140" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="810" y="186" font-size="27" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">F</text>
+<path d="M910 198V48" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<text x="934" y="109" font-size="25" fill="#455968" text-anchor="start" font-weight="700">Read up:</text>
+<text x="934" y="153" font-size="36" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">F7B</text>
+</svg>

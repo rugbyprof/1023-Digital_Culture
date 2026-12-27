@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 350" width="1168" height="350" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Six conversions</title><desc id="d">Decimal to binary: subtract place values. Binary to decimal: add place values. Between binary and hex: groups of four. Decimal to hex: divide by 16 and read up. Hex to decimal: multiply by the place values and add.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="350" fill="#fff"/>
+<rect x="20" y="130" width="270" height="90" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="155" y="186" font-size="32" fill="#79032b" text-anchor="middle" font-weight="700">Decimal</text>
+<rect x="449" y="130" width="270" height="90" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="584" y="186" font-size="32" fill="#79032b" text-anchor="middle" font-weight="700">Binary</text>
+<rect x="878" y="130" width="270" height="90" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1013" y="186" font-size="32" fill="#79032b" text-anchor="middle" font-weight="700">Hex</text>
+<path d="M298 158H441" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="370" y="146" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">subtract</text>
+<path d="M441 194H298" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="370" y="222" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">add</text>
+<path d="M727 175H870" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<text x="799" y="160" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">groups</text>
+<text x="799" y="204" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">of four</text>
+<path d="M155 122V44H1013V122" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="584" y="30" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">divide by 16, and read up</text>
+<path d="M1013 228V306H155V228" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="584" y="338" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">multiply by 256, 16, 1, and add</text>
+</svg>

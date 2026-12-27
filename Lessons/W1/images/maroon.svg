@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 232" width="1168" height="232" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The color #79032B</title><desc id="d">Red is 79, which is 121 out of 255. Green is 03, which is 3 out of 255. Blue is 2B, which is 43 out of 255.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="232" fill="#fff"/>
+<rect x="20" y="10" width="300" height="210" rx="6" fill="#79032b" stroke="#79032b" stroke-width="2"/>
+<text x="170" y="128" font-size="38" fill="#fff" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">#79032B</text>
+<text x="495" y="40" font-size="25" fill="#455968" text-anchor="middle" font-weight="700">Red</text>
+<rect x="380" y="58" width="230" height="76" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="495" y="110" font-size="40" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">79</text>
+<text x="495" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">121 out of 255</text>
+<text x="755" y="40" font-size="25" fill="#455968" text-anchor="middle" font-weight="700">Green</text>
+<rect x="640" y="58" width="230" height="76" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="755" y="110" font-size="40" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">03</text>
+<text x="755" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">3 out of 255</text>
+<text x="1015" y="40" font-size="25" fill="#455968" text-anchor="middle" font-weight="700">Blue</text>
+<rect x="900" y="58" width="230" height="76" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1015" y="110" font-size="40" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">2B</text>
+<text x="1015" y="190" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">43 out of 255</text>
+</svg>
