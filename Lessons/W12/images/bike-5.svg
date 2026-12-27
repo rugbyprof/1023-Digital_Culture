@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 384" width="1168" height="384" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The bike: attack</title><desc id="d">resource: Your $400 bike. vulnerability: A thin cable lock. adversary: A thief with bolt cutters. threat: The bike could be stolen. risk: It's a busy rack, and you'd be out $400. attack: the adversary acts.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="384" fill="#fff"/>
+<path d="M160 136C160 40 340 40 584 40S1008 40 1008 128" fill="none" stroke="#455968" stroke-width="4" stroke-dasharray="12 9" marker-end="url(#g)"/>
+<rect x="334" y="14" width="500" height="56" rx="6" fill="#fff" stroke="#455968" stroke-width="2"/>
+<text x="350" y="50" font-size="20" fill="#79032b" text-anchor="start" font-weight="700">THREAT</text>
+<text x="818" y="50" font-size="23" fill="#182637" text-anchor="end" font-weight="700">The bike could be stolen</text>
+<rect x="20" y="140" width="280" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="160" y="170" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">ADVERSARY</text>
+<text x="160" y="208" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A thief with</text>
+<text x="160" y="239.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">bolt cutters</text>
+<rect x="444" y="140" width="280" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="170" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">VULNERABILITY</text>
+<text x="584" y="208" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">A thin cable</text>
+<text x="584" y="239.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">lock</text>
+<rect x="868" y="140" width="280" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="170" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">SYSTEM RESOURCE</text>
+<text x="1008" y="208" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Your $400 bike</text>
+<path d="M304 204H438" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<text x="370" y="190" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">ATTACK</text>
+<path d="M728 204H862" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<rect x="20" y="304" width="554" height="62" rx="6" fill="#fff" stroke="#455968" stroke-width="2"/>
+<text x="36" y="342" font-size="20" fill="#79032b" text-anchor="start" font-weight="700">RISK</text>
+<text x="558" y="342" font-size="23" fill="#182637" text-anchor="end" font-weight="700">It's a busy rack, and you'd be out $400</text>
+</svg>

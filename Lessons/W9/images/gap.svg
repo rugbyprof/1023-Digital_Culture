@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 212" width="1168" height="212" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Two speeds</title><desc id="d">Technology has moved a long way. Culture has moved a short way. Between them is a gap.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="212" fill="#fff"/>
+<text x="20" y="62" font-size="26" fill="#182637" text-anchor="start" font-weight="700">Technology</text>
+<path d="M220 54H1130" stroke="#79032b" stroke-width="26" fill="none"/><path d="M1118 26L1158 54L1118 82Z" fill="#79032b"/><text x="20" y="172" font-size="26" fill="#182637" text-anchor="start" font-weight="700">Culture</text>
+<path d="M220 164H470" stroke="#455968" stroke-width="26" fill="none"/><path d="M458 136L498 164L458 192Z" fill="#455968"/><path d="M520 164H1140" stroke="#ffc039" stroke-width="5" stroke-dasharray="12 10"/>
+<rect x="720" y="136" width="240" height="56" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="840" y="173" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">The gap</text>
+</svg>

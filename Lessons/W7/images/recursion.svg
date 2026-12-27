@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 164" width="1168" height="164" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A function that calls itself</title><desc id="d">countdown(3) prints 3 and calls countdown(2), which prints 2 and calls countdown(1), which prints 1 and calls countdown(0), which prints Blastoff and stops.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="164" fill="#fff"/>
+<rect x="20" y="30" width="236" height="110" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="138" y="74" font-size="24" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">countdown(3)</text>
+<text x="138" y="116" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">prints 3</text>
+<path d="M258 85H306" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="310" y="30" width="236" height="110" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="428" y="74" font-size="24" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">countdown(2)</text>
+<text x="428" y="116" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">prints 2</text>
+<path d="M548 85H596" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="600" y="30" width="236" height="110" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="718" y="74" font-size="24" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">countdown(1)</text>
+<text x="718" y="116" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">prints 1</text>
+<path d="M838 85H886" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="890" y="30" width="236" height="110" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="74" font-size="24" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">countdown(0)</text>
+<text x="1008" y="116" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">prints Blastoff!</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 350" width="1168" height="350" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Something new joins the pattern</title><desc id="d">The smartphone is in the middle, and all six parts have changed.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="350" fill="#fff"/>
+<rect x="20" y="16" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="160" y="54" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Family</text>
+<text x="160" y="90" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Group chat</text>
+<path d="M430 148L306 64" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="20" y="128" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="160" y="166" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Friends</text>
+<text x="160" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Always in touch</text>
+<path d="M430 172L306 176" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="20" y="240" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="160" y="278" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">News</text>
+<text x="160" y="314" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">All day long</text>
+<path d="M430 196L306 288" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="868" y="16" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="54" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Work</text>
+<text x="1008" y="90" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Email at night</text>
+<path d="M738 148L862 64" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="868" y="128" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="166" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Travel</text>
+<text x="1008" y="202" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A voice tells you</text>
+<path d="M738 172L862 176" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="868" y="240" width="280" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="278" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Memory</text>
+<text x="1008" y="314" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">5,000 photos</text>
+<path d="M738 196L862 288" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="436" y="112" width="296" height="124" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="182" font-size="32" fill="#182637" text-anchor="middle" font-weight="700">Smartphone</text>
+</svg>

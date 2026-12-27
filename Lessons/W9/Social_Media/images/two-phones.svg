@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 364" width="1168" height="364" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Two feeds</title><desc id="d">Sam's phone shows football and truck repair. Kim's phone shows baking, cats, and knitting. It is the same app at the same minute.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="364" fill="#fff"/>
+<rect x="120" y="14" width="340" height="336" rx="26" fill="#0d1117"/><rect x="134" y="58" width="312" height="272" fill="#fff"/><text x="290" y="45" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">Sam's phone</text>
+<rect x="148" y="72" width="284" height="50" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="290" y="105" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Football</text>
+<rect x="148" y="134" width="284" height="50" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="290" y="167" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Football trades</text>
+<rect x="148" y="196" width="284" height="50" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="290" y="229" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Truck repair</text>
+<rect x="148" y="258" width="284" height="50" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="290" y="291" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Football</text>
+<rect x="708" y="14" width="340" height="336" rx="26" fill="#0d1117"/><rect x="722" y="58" width="312" height="272" fill="#fff"/><text x="878" y="45" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">Kim's phone</text>
+<rect x="736" y="72" width="284" height="50" rx="6" fill="#ffc039" stroke="#ffc039" stroke-width="2"/>
+<text x="878" y="105" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Baking bread</text>
+<rect x="736" y="134" width="284" height="50" rx="6" fill="#ffc039" stroke="#ffc039" stroke-width="2"/>
+<text x="878" y="167" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Cat videos</text>
+<rect x="736" y="196" width="284" height="50" rx="6" fill="#ffc039" stroke="#ffc039" stroke-width="2"/>
+<text x="878" y="229" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Knitting</text>
+<rect x="736" y="258" width="284" height="50" rx="6" fill="#ffc039" stroke="#ffc039" stroke-width="2"/>
+<text x="878" y="291" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">Baking disasters</text>
+<text x="584" y="164" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Same app.</text>
+<text x="584" y="197.75" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Same minute.</text>
+</svg>

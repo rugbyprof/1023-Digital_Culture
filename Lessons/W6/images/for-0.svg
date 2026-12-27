@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 230" width="1168" height="230" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Running: print("Lap", i)</title><desc id="d">In memory: i is 0. On the screen: Lap 0.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="230" fill="#fff"/>
+<text x="20" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Your program</text>
+<text x="600" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Memory</text>
+<text x="880" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Screen</text>
+<rect x="20" y="40" width="540" height="176" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="36" y="76" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">for i in range(3):</text>
+<rect x="20" y="87" width="540" height="40" fill="#ffc039"/>
+<text x="36" y="116" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    print("Lap", i)</text>
+<text x="36" y="156" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">print("Finished")</text>
+<text x="600" y="78" font-size="21" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">i</text>
+<rect x="722" y="44" width="126" height="52" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="785" y="78" font-size="21" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">0</text>
+<rect x="880" y="40" width="268" height="176" rx="6" fill="#0d1117" stroke="#0d1117" stroke-width="2"/>
+<text x="896" y="78" font-size="20" fill="#fdfaf5" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">Lap 0</text>
+</svg>

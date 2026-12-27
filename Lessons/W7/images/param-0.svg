@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 266" width="1168" height="266" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Running: greet("Ana")</title><desc id="d">In memory: nothing. On the screen: nothing.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="266" fill="#fff"/>
+<text x="20" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Your program</text>
+<text x="590" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Memory</text>
+<text x="890" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Screen</text>
+<rect x="20" y="40" width="540" height="212" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="36" y="76" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">def greet(name):</text>
+<text x="36" y="116" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    print("Hi,", name)</text>
+<text x="36" y="156" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve"></text>
+<rect x="20" y="167" width="540" height="40" fill="#ffc039"/>
+<text x="36" y="196" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">greet("Ana")</text>
+<text x="36" y="236" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">greet("Ben")</text>
+<rect x="890" y="40" width="258" height="212" rx="6" fill="#0d1117" stroke="#0d1117" stroke-width="2"/>
+</svg>

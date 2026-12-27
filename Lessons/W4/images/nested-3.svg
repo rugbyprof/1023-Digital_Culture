@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 426" width="1168" height="426" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The program is finished</title><desc id="d">In memory: hungry is True, money is False. Tested: if hungry: True, if money: False. On the screen: Eat at home.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="426" fill="#fff"/>
+<text x="20" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Your program</text>
+<text x="600" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Memory</text>
+<text x="880" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Screen</text>
+<rect x="20" y="40" width="540" height="372" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="36" y="76" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">hungry = True</text>
+<text x="36" y="116" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">money = False</text>
+<text x="36" y="156" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">if hungry:</text>
+<rect x="462" y="132" width="84" height="32" rx="16" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="504" y="155" font-size="19" fill="#fff" text-anchor="middle" font-weight="700">True</text>
+<text x="36" y="196" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    if money:</text>
+<rect x="462" y="172" width="84" height="32" rx="16" fill="#fff" stroke="#79032b" stroke-width="2"/>
+<text x="504" y="195" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
+<text x="36" y="236" font-size="22" fill="#a3b0ba" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">        print("Eat out")</text>
+<text x="36" y="276" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    else:</text>
+<text x="36" y="316" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">        print("Eat at home")</text>
+<text x="36" y="356" font-size="22" fill="#a3b0ba" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">else:</text>
+<text x="36" y="396" font-size="22" fill="#a3b0ba" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    print("Take a nap")</text>
+<text x="600" y="78" font-size="21" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">hungry</text>
+<rect x="722" y="44" width="126" height="52" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="785" y="78" font-size="21" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">True</text>
+<text x="600" y="148" font-size="21" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">money</text>
+<rect x="722" y="114" width="126" height="52" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="785" y="148" font-size="21" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">False</text>
+<rect x="880" y="40" width="268" height="372" rx="6" fill="#0d1117" stroke="#0d1117" stroke-width="2"/>
+<text x="896" y="78" font-size="20" fill="#fdfaf5" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">Eat at home</text>
+</svg>

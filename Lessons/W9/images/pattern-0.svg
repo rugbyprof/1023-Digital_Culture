@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 350" width="1168" height="350" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Something new joins the pattern</title><desc id="d">Six parts of daily life, each done the old way.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="350" fill="#fff"/>
+<rect x="20" y="50" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="145" y="88" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Family</text>
+<text x="145" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Dinner at six</text>
+<rect x="290" y="50" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="415" y="88" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Friends</text>
+<text x="415" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">See them at school</text>
+<rect x="560" y="50" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="685" y="88" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">News</text>
+<text x="685" y="124" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">The evening paper</text>
+<rect x="20" y="180" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="145" y="218" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Work</text>
+<text x="145" y="254" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Ends at five</text>
+<rect x="290" y="180" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="415" y="218" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Travel</text>
+<text x="415" y="254" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A paper map</text>
+<rect x="560" y="180" width="250" height="96" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="685" y="218" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Memory</text>
+<text x="685" y="254" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">A photo album</text>
+</svg>

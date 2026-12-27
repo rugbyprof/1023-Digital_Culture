@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 436" width="1168" height="436" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Four functions</title><desc id="d">Total 320, smallest 75, biggest 90, and average 80, each next to its formula.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="436" fill="#fff"/>
+<rect x="156" y="10" width="56" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="212" y="10" width="220" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="322" y="35" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">A</text>
+<rect x="432" y="10" width="240" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="552" y="35" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">D</text>
+<rect x="672" y="10" width="340" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="842" y="35" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">E</text>
+<rect x="156" y="44" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="72" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">3</text>
+<rect x="212" y="44" width="220" height="42" fill="#182637" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="322" y="73" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Item</text>
+<rect x="432" y="44" width="240" height="42" fill="#182637" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="552" y="73" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Sales</text>
+<rect x="672" y="44" width="340" height="42" fill="#182637" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="842" y="73" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">The formula</text>
+<rect x="156" y="86" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="114" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">4</text>
+<rect x="212" y="86" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="115" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Cookies</text>
+<rect x="432" y="86" width="240" height="42" fill="#ffc039" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="115" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$80.00</text>
+<rect x="672" y="86" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="156" y="128" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="156" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">5</text>
+<rect x="212" y="128" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="157" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Brownies</text>
+<rect x="432" y="128" width="240" height="42" fill="#ffc039" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="157" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$75.00</text>
+<rect x="672" y="128" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="156" y="170" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="198" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">6</text>
+<rect x="212" y="170" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="199" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Lemonade</text>
+<rect x="432" y="170" width="240" height="42" fill="#ffc039" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="199" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$90.00</text>
+<rect x="672" y="170" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="156" y="212" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="240" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">7</text>
+<rect x="212" y="212" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="241" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Cupcakes</text>
+<rect x="432" y="212" width="240" height="42" fill="#ffc039" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="241" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$75.00</text>
+<rect x="672" y="212" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="156" y="254" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="282" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">8</text>
+<rect x="212" y="254" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="283" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Total</text>
+<rect x="432" y="254" width="240" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="283" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$320.00</text>
+<rect x="672" y="254" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="684" y="283" font-size="21" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">=SUM(D4:D7)</text>
+<rect x="156" y="296" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="324" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">9</text>
+<rect x="212" y="296" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="325" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Smallest</text>
+<rect x="432" y="296" width="240" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="325" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$75.00</text>
+<rect x="672" y="296" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="684" y="325" font-size="21" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">=MIN(D4:D7)</text>
+<rect x="156" y="338" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="366" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">10</text>
+<rect x="212" y="338" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="367" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Biggest</text>
+<rect x="432" y="338" width="240" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="367" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$90.00</text>
+<rect x="672" y="338" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="684" y="367" font-size="21" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">=MAX(D4:D7)</text>
+<rect x="156" y="380" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="184" y="408" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">11</text>
+<rect x="212" y="380" width="220" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="224" y="409" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Average</text>
+<rect x="432" y="380" width="240" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="660" y="409" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$80.00</text>
+<rect x="672" y="380" width="340" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="684" y="409" font-size="21" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">=AVERAGE(D4:D7)</text>
+</svg>

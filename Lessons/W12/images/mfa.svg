@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 220" width="1168" height="220" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Multifactor authentication</title><desc id="d">Something you know plus something you have lets you in.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="220" fill="#fff"/>
+<rect x="20" y="50" width="300" height="120" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="170" y="88" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">SOMETHING YOU KNOW</text>
+<text x="170" y="134" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">Your password</text>
+<text x="364" y="122" font-size="48" fill="#182637" text-anchor="middle" font-weight="700">+</text>
+<rect x="408" y="50" width="300" height="120" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="558" y="88" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">SOMETHING YOU HAVE</text>
+<text x="558" y="134" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">Your phone</text>
+<path d="M720 110H826" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="838" y="50" width="310" height="120" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="993" y="120" font-size="30" fill="#182637" text-anchor="middle" font-weight="700">You're in</text>
+</svg>

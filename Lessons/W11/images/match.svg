@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 332" width="1168" height="332" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Putting the name back</title><desc id="d">Hospital data without names, and a public list with names, both have ZIP code, birth date, and sex. Matching those three puts a name on the illness.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="332" fill="#fff"/>
+<rect x="20" y="16" width="380" height="300" rx="6" fill="#fff" stroke="#455968" stroke-width="2"/>
+<text x="210" y="52" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Hospital data, no names</text>
+<rect x="44" y="72" width="332" height="46" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="210" y="103" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Illness</text>
+<rect x="44" y="130" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="210" y="161" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">ZIP code</text>
+<rect x="44" y="188" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="210" y="219" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Birth date</text>
+<rect x="44" y="246" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="210" y="277" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Sex</text>
+<rect x="768" y="16" width="380" height="300" rx="6" fill="#fff" stroke="#455968" stroke-width="2"/>
+<text x="958" y="52" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">A public list</text>
+<rect x="792" y="72" width="332" height="46" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="958" y="103" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Name</text>
+<rect x="792" y="130" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="958" y="161" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">ZIP code</text>
+<rect x="792" y="188" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="958" y="219" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Birth date</text>
+<rect x="792" y="246" width="332" height="46" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="958" y="277" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Sex</text>
+<path d="M382 153H786" stroke="#79032b" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M382 211H786" stroke="#79032b" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M382 269H786" stroke="#79032b" stroke-width="4" stroke-dasharray="10 8"/>
+<rect x="446" y="76" width="276" height="46" rx="6" fill="#79032b" stroke="#79032b" stroke-width="2"/>
+<text x="584" y="107" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">Now it has a name</text>
+</svg>

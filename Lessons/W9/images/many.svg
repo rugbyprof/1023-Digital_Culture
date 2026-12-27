@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 342" width="1168" height="342" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Who gets to talk</title><desc id="d">On the left, one sender reaches five people. On the right, seven people are all connected to each other.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="342" fill="#fff"/>
+<text x="290" y="34" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">A few to many</text>
+<text x="878" y="34" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Many to many</text>
+<path d="M290 110L70 262" stroke="#455968" stroke-width="3"/><path d="M290 110L180 262" stroke="#455968" stroke-width="3"/><path d="M290 110L290 262" stroke="#455968" stroke-width="3"/><path d="M290 110L400 262" stroke="#455968" stroke-width="3"/><path d="M290 110L510 262" stroke="#455968" stroke-width="3"/><circle cx="290" cy="104" r="34" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="70" cy="268" r="17" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/>
+<circle cx="180" cy="268" r="17" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/>
+<circle cx="290" cy="268" r="17" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/>
+<circle cx="400" cy="268" r="17" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/>
+<circle cx="510" cy="268" r="17" fill="#edf2f6" stroke="#182637" stroke-width="2.5"/>
+<path d="M878 74L1027 114" stroke="#455968" stroke-width="2"/><path d="M878 74L1063 204" stroke="#455968" stroke-width="2"/><path d="M878 74L960 276" stroke="#455968" stroke-width="2"/><path d="M878 74L796 276" stroke="#455968" stroke-width="2"/><path d="M878 74L693 204" stroke="#455968" stroke-width="2"/><path d="M878 74L729 114" stroke="#455968" stroke-width="2"/><path d="M1027 114L1063 204" stroke="#455968" stroke-width="2"/><path d="M1027 114L960 276" stroke="#455968" stroke-width="2"/><path d="M1027 114L796 276" stroke="#455968" stroke-width="2"/><path d="M1027 114L693 204" stroke="#455968" stroke-width="2"/><path d="M1027 114L729 114" stroke="#455968" stroke-width="2"/><path d="M1063 204L960 276" stroke="#455968" stroke-width="2"/><path d="M1063 204L796 276" stroke="#455968" stroke-width="2"/><path d="M1063 204L693 204" stroke="#455968" stroke-width="2"/><path d="M1063 204L729 114" stroke="#455968" stroke-width="2"/><path d="M960 276L796 276" stroke="#455968" stroke-width="2"/><path d="M960 276L693 204" stroke="#455968" stroke-width="2"/><path d="M960 276L729 114" stroke="#455968" stroke-width="2"/><path d="M796 276L693 204" stroke="#455968" stroke-width="2"/><path d="M796 276L729 114" stroke="#455968" stroke-width="2"/><path d="M693 204L729 114" stroke="#455968" stroke-width="2"/><circle cx="878" cy="74" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="1027" cy="114" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="1063" cy="204" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="960" cy="276" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="796" cy="276" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="693" cy="204" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<circle cx="729" cy="114" r="19" fill="#ffc039" stroke="#182637" stroke-width="2.5"/>
+<text x="290" y="326" font-size="23" fill="#182637" text-anchor="middle" font-weight="400">TV, radio, newspapers, movies</text>
+<text x="878" y="326" font-size="23" fill="#182637" text-anchor="middle" font-weight="400">The web</text>
+</svg>

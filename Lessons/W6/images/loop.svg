@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 252" width="1168" height="252" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A while loop</title><desc id="d">Ask whether x &lt;= 3. If it is True, do the block and change x, then ask again. If it is False, go on with the rest of the program.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="252" fill="#fff"/>
+<path d="M20 114H136" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<path d="M290 54L440 114L290 174L140 114Z" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="290" y="122" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">x &lt;= 3?</text>
+<path d="M440 114H596" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="516" y="100" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">True</text>
+<rect x="600" y="68" width="270" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="735" y="106" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">do the block,</text>
+<text x="735" y="136" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">and change x</text>
+<path d="M735 68V22H70V106" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="420" y="48" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">then ask again</text>
+<path d="M290 174V236" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="340" y="208" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
+<text x="306" y="240" font-size="21" fill="#455968" text-anchor="start" font-weight="700">go on with the rest</text>
+</svg>

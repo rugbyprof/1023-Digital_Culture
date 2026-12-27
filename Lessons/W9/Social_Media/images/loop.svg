@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 258" width="1168" height="258" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">How a feed learns</title><desc id="d">You stop and watch. The app writes it down, guesses what you will watch next, and shows you more. Then it starts over.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="258" fill="#fff"/>
+<rect x="20" y="20" width="228" height="116" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="134" y="72" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">You stop</text>
+<text x="134" y="103.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">and watch</text>
+<path d="M254 78H312" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="320" y="20" width="228" height="116" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="434" y="72" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">The app</text>
+<text x="434" y="103.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">writes it down</text>
+<path d="M554 78H612" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="620" y="20" width="228" height="116" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="734" y="72" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">It guesses what</text>
+<text x="734" y="103.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">you'll watch next</text>
+<path d="M854 78H912" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="920" y="20" width="228" height="116" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1034" y="72" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">It shows you</text>
+<text x="1034" y="103.25" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">more of that</text>
+<path d="M1034 142V206H134V144" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<text x="584" y="240" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Again, and again, and again</text>
+</svg>

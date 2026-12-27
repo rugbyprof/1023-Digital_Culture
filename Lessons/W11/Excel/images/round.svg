@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 310" width="1168" height="310" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Hiding the decimals</title><desc id="d">With no decimals, the column shows 8, 8, 9, and 8 dollars, and a total of 32.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="310" fill="#fff"/>
+<rect x="296" y="10" width="56" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<rect x="352" y="10" width="260" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="482" y="35" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">A</text>
+<rect x="612" y="10" width="260" height="34" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="742" y="35" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">E</text>
+<rect x="296" y="44" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="72" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">3</text>
+<rect x="352" y="44" width="260" height="42" fill="#182637" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="482" y="73" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Item</text>
+<rect x="612" y="44" width="260" height="42" fill="#182637" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="742" y="73" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Give back</text>
+<rect x="296" y="86" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="114" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">4</text>
+<rect x="352" y="86" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="364" y="115" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Cookies</text>
+<rect x="612" y="86" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="860" y="115" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$8</text>
+<rect x="296" y="128" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="156" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">5</text>
+<rect x="352" y="128" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="364" y="157" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Brownies</text>
+<rect x="612" y="128" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="860" y="157" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$8</text>
+<rect x="296" y="170" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="198" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">6</text>
+<rect x="352" y="170" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="364" y="199" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Lemonade</text>
+<rect x="612" y="170" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="860" y="199" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$9</text>
+<rect x="296" y="212" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="240" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">7</text>
+<rect x="352" y="212" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="364" y="241" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Cupcakes</text>
+<rect x="612" y="212" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="860" y="241" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$8</text>
+<rect x="296" y="254" width="56" height="42" fill="#edf2f6" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="324" y="282" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">8</text>
+<rect x="352" y="254" width="260" height="42" fill="#fff" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="364" y="283" font-size="22" fill="#182637" text-anchor="start" font-weight="400">Total</text>
+<rect x="612" y="254" width="260" height="42" fill="#ffc039" stroke="#bdccd5" stroke-width="1.5"/>
+<text x="860" y="283" font-size="22" fill="#182637" text-anchor="end" font-weight="400">$32</text>
+</svg>

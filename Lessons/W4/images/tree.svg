@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 270" width="1168" height="270" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A question inside a question</title><desc id="d">If you are hungry, ask about money: yes means eat out, no means eat at home. If you are not hungry, take a nap. Nobody asks about money.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="270" fill="#fff"/>
+<path d="M170 22L300 80L170 138L40 80Z" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="170" y="88" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">hungry?</text>
+<path d="M560 22L690 80L560 138L430 80Z" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="560" y="88" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">money?</text>
+<path d="M300 80H426" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="362" y="66" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">True</text>
+<path d="M690 80H846" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="766" y="66" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">True</text>
+<rect x="850" y="50" width="260" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="980" y="88" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Eat out</text>
+<path d="M560 138V196" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="600" y="172" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
+<rect x="430" y="200" width="260" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="560" y="238" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Eat at home</text>
+<path d="M170 138V196" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="210" y="172" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
+<rect x="40" y="200" width="260" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="170" y="238" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">Take a nap</text>
+</svg>

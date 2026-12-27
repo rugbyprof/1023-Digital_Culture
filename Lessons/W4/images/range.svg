@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 112" width="1168" height="112" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Ages 13 to 19</title><desc id="d">A number line with 13 through 19 marked, including both ends.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="112" fill="#fff"/>
+<rect x="714" y="42" width="288" height="30" fill="#ffc039"/>
+<path d="M90 57H1098" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M90 44V70" stroke="#182637" stroke-width="3"/>
+<text x="90" y="100" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">0</text>
+<path d="M330 44V70" stroke="#182637" stroke-width="3"/>
+<text x="330" y="100" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+<path d="M570 44V70" stroke="#182637" stroke-width="3"/>
+<text x="570" y="100" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">10</text>
+<path d="M714 44V70" stroke="#182637" stroke-width="3"/>
+<text x="714" y="100" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">13</text>
+<path d="M1002 44V70" stroke="#182637" stroke-width="3"/>
+<text x="1002" y="100" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">19</text>
+<circle cx="714" cy="57" r="10" fill="#182637"/><circle cx="1002" cy="57" r="10" fill="#182637"/>
+<text x="858" y="28" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">teenager</text>
+</svg>

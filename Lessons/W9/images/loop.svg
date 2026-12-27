@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 312" width="1168" height="312" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Global and local</title><desc id="d">Technology comes from everywhere to a local culture, which changes it to fit. What it makes goes back out to the world.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="312" fill="#fff"/>
+<rect x="20" y="90" width="320" height="130" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="180" y="146" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">Technology</text>
+<text x="180" y="179.75" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">from everywhere</text>
+<rect x="828" y="90" width="320" height="130" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="988" y="146" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">Your</text>
+<text x="988" y="179.75" font-size="27" fill="#182637" text-anchor="middle" font-weight="700">local culture</text>
+<path d="M346 116C480 40 690 40 822 112" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<text x="584" y="44" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">You take it in, and change it to fit</text>
+<path d="M822 198C690 274 480 274 346 202" fill="none" stroke="#79032b" stroke-width="4" marker-end="url(#w)"/>
+<text x="584" y="292" font-size="24" fill="#182637" text-anchor="middle" font-weight="700">What you made goes back out</text>
+</svg>

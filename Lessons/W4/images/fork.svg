@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 240" width="1168" height="240" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">if and else are a fork in the road</title><desc id="d">If x % 2 == 0 is True, print even. If it is False, print odd. Then both paths join and the program keeps going.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="240" fill="#fff"/>
+<path d="M270 55L420 120L270 185L120 120Z" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="270" y="128" font-size="23" fill="#182637" text-anchor="middle" font-weight="700">x % 2 == 0?</text>
+<path d="M20 120H112" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<path d="M270 55V38H546" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="400" y="28" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">True</text>
+<rect x="550" y="8" width="270" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="685" y="46" font-size="22" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">print("even")</text>
+<path d="M270 185V202H546" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="400" y="230" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
+<rect x="550" y="172" width="270" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="685" y="210" font-size="22" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">print("odd")</text>
+<path d="M820 38H910V120" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M820 202H910V120" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M910 120H986" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="1070" y="128" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">keep going</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 424" width="1168" height="424" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A made-up phishing email</title><desc id="d">Five numbered clues: 1 a strange sender address, 2 a threat, 3 no name, 4 asks for a password and code, 5 a link to another site.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="424" fill="#fff"/>
+<rect x="20" y="12" width="1050" height="398" rx="6" fill="#fff" stroke="#455968" stroke-width="2"/>
+<rect x="21" y="13" width="1048" height="104" rx="6" fill="#edf2f6"/><text x="50" y="52" font-size="24" fill="#182637" text-anchor="start" font-weight="400">From:  Campus IT Help &lt;it-help@campus-verify.example></text>
+<text x="50" y="94" font-size="24" fill="#182637" text-anchor="start" font-weight="700">Subject:  Your account will be DELETED TODAY</text>
+<text x="50" y="160" font-size="24" fill="#182637" text-anchor="start" font-weight="400">Dear user,</text>
+<text x="50" y="206" font-size="24" fill="#182637" text-anchor="start" font-weight="400">We noticed a problem. You have 1 hour to keep your email and grades.</text>
+<text x="50" y="252" font-size="24" fill="#182637" text-anchor="start" font-weight="400">Reply with your password and the code we text you, or sign in here:</text>
+<rect x="50" y="276" width="260" height="54" rx="6" fill="#79032b" stroke="#79032b" stroke-width="2"/>
+<text x="180" y="311" font-size="23" fill="#fff" text-anchor="middle" font-weight="700">Keep my account</text>
+<text x="334" y="311" font-size="22" fill="#455968" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">http://campus.example.keep-login.test/</text>
+<text x="50" y="384" font-size="24" fill="#182637" text-anchor="start" font-weight="400">IT Help Desk</text>
+<circle cx="1116" cy="44" r="19" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="1116" y="52" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<circle cx="1116" cy="86" r="19" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="1116" y="94" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<circle cx="1116" cy="152" r="19" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="1116" y="160" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<circle cx="1116" cy="244" r="19" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="1116" y="252" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<circle cx="1116" cy="303" r="19" fill="#ffc039" stroke="#182637" stroke-width="2"/><text x="1116" y="311" font-size="22" fill="#182637" text-anchor="middle" font-weight="700">5</text>
+</svg>

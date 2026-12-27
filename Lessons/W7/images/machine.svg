@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 166" width="1168" height="166" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A function is like a machine</title><desc id="d">The argument 5 goes into double, which multiplies by 2. The return value 10 comes out.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="166" fill="#fff"/>
+<rect x="384" y="24" width="400" height="120" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="76" font-size="32" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">double</text>
+<text x="584" y="116" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">multiply by 2</text>
+<rect x="60" y="54" width="130" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="125" y="94" font-size="28" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">5</text>
+<path d="M194 84H378" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="286" y="66" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">goes in</text>
+<path d="M788 84H972" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="880" y="66" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">comes out</text>
+<rect x="978" y="54" width="130" height="60" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1043" y="94" font-size="28" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">10</text>
+<text x="125" y="146" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">argument</text>
+<text x="1043" y="146" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">return value</text>
+</svg>

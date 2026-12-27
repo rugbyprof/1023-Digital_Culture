@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 148" width="1168" height="148" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The four Vs</title><desc id="d">Volume: how much? Velocity: how fast? Variety: how many kinds? Veracity: how true?</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="148" fill="#fff"/>
+<rect x="20" y="16" width="268" height="116" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="154" y="66" font-size="34" fill="#182637" text-anchor="middle" font-weight="700">Volume</text>
+<text x="154" y="106" font-size="24" fill="#182637" text-anchor="middle" font-weight="400">How much?</text>
+<rect x="306" y="16" width="268" height="116" rx="6" fill="#edf2f6" stroke="#455968" stroke-width="2"/>
+<text x="440" y="66" font-size="34" fill="#455968" text-anchor="middle" font-weight="700">Velocity</text>
+<text x="440" y="106" font-size="24" fill="#455968" text-anchor="middle" font-weight="400">How fast?</text>
+<rect x="592" y="16" width="268" height="116" rx="6" fill="#edf2f6" stroke="#455968" stroke-width="2"/>
+<text x="726" y="66" font-size="34" fill="#455968" text-anchor="middle" font-weight="700">Variety</text>
+<text x="726" y="106" font-size="24" fill="#455968" text-anchor="middle" font-weight="400">How many kinds?</text>
+<rect x="878" y="16" width="268" height="116" rx="6" fill="#edf2f6" stroke="#455968" stroke-width="2"/>
+<text x="1012" y="66" font-size="34" fill="#455968" text-anchor="middle" font-weight="700">Veracity</text>
+<text x="1012" y="106" font-size="24" fill="#455968" text-anchor="middle" font-weight="400">How true?</text>
+</svg>

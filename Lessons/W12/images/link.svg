@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 215" width="1168" height="215" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Reading a web address</title><desc id="d">In https://mybank.example.keep-login.test/mybank the site is keep-login.test, the part just before the first single slash.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="215" fill="#fff"/>
+<text x="60" y="120" font-size="36" font-family="Menlo, Consolas, 'Liberation Mono', monospace" fill="#455968" textLength="173.6" font-weight="700">https://</text>
+<text x="396.35" y="44" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">Put there to fool you</text>
+<text x="233.6" y="120" font-size="36" font-family="Menlo, Consolas, 'Liberation Mono', monospace" fill="#455968" textLength="325.5" font-weight="700">mybank.example.</text>
+<rect x="554.1" y="80" width="335.5" height="58" fill="#ffc039"/><text x="721.85" y="190" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Who you're really talking to</text>
+<text x="559.1" y="120" font-size="36" font-family="Menlo, Consolas, 'Liberation Mono', monospace" fill="#182637" textLength="325.5" font-weight="700">keep-login.test</text>
+<text x="960.5500000000001" y="44" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">So is this</text>
+<text x="884.6" y="120" font-size="36" font-family="Menlo, Consolas, 'Liberation Mono', monospace" fill="#455968" textLength="151.9" font-weight="700">/mybank</text>
+</svg>
