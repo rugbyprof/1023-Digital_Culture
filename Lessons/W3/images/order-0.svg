@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 100" width="1168" height="100" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">2 + 3 * 4 ** 2 // 5 - 1</title><desc id="d">Work out 4 ** 2 next.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="100" fill="#fff"/>
+<rect x="477.078" y="18" width="186.152" height="66" rx="6" fill="#ffc039"/>
+<text x="265.542" y="67" font-size="46" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">2 + 3 * 4 ** 2 // 5 - 1</text>
+</svg>

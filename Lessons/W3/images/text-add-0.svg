@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 290" width="1168" height="290" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Running: a = input("First: ")</title><desc id="d">In memory: a is "5". On the screen: First: 5.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="290" fill="#fff"/>
+<text x="20" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Your program</text>
+<text x="560" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Memory</text>
+<text x="850" y="26" font-size="20" fill="#455968" text-anchor="start" font-weight="700">Screen</text>
+<rect x="20" y="40" width="500" height="236" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<rect x="20" y="51" width="500" height="46" fill="#ffc039"/>
+<text x="36" y="84" font-size="23" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">a = input("First: ")</text>
+<text x="36" y="134" font-size="23" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">b = input("Second: ")</text>
+<text x="36" y="184" font-size="23" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">print(a + b)</text>
+<text x="560" y="82" font-size="23" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">a</text>
+<rect x="660" y="44" width="150" height="58" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="735" y="82" font-size="23" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">"5"</text>
+<rect x="850" y="40" width="298" height="236" rx="6" fill="#0d1117" stroke="#0d1117" stroke-width="2"/>
+<text x="868" y="80" font-size="21" fill="#fdfaf5" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">First: 5</text>
+</svg>
