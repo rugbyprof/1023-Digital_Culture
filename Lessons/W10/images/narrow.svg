@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 316" width="1168" height="316" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">From too big to just right</title><desc id="d">Phones: a whole library. Money on phones: still a whole book. Money on phones in Kenya: getting there. Why did it catch on in Kenya?: fits in 5 to 10 minutes.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="316" fill="#fff"/>
+<rect x="20" y="10" width="1128" height="64" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="40" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Phones</text>
+<text x="584" y="64" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">a whole library</text>
+<rect x="134" y="86" width="900" height="64" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="116" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Money on phones</text>
+<text x="584" y="140" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">still a whole book</text>
+<rect x="239" y="162" width="690" height="64" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="192" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Money on phones in Kenya</text>
+<text x="584" y="216" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">getting there</text>
+<rect x="324" y="238" width="520" height="64" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="268" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Why did it catch on in Kenya?</text>
+<text x="584" y="292" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">fits in 5 to 10 minutes</text>
+</svg>

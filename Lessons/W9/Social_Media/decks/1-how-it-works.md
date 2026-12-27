@@ -5,7 +5,7 @@ size: 16:9
 paginate: true
 title: How social media works
 description: Who uses it, how it makes money, and how a feed decides.
-footer: CMPS 1023   /   The Digital Culture
+footer: CMPS 1023 / The Digital Culture
 ---
 
 <!-- _class: cover -->
@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / SOCIAL MEDIA 1 OF 3
+### SOCIAL MEDIA 1 OF 3
 
 ## How social media works
 
@@ -59,12 +59,12 @@ So is YouTube social media? Is a group chat? A video game?
 
 ## It hasn't been around long
 
-| Year | |
-| --- | --- |
-| **1997** | SixDegrees: profiles, and lists of friends |
-| **2004** | Facebook, for students at one college |
-| **2005** | YouTube |
-| **2010** | Instagram |
+| Year     |                                                          |
+| -------- | -------------------------------------------------------- |
+| **1997** | SixDegrees: profiles, and lists of friends               |
+| **2004** | Facebook, for students at one college                    |
+| **2005** | YouTube                                                  |
+| **2010** | Instagram                                                |
 | **2018** | TikTok merges with Musical.ly, and takes off in the U.S. |
 
 The six questions in this week's article are from **1997**, before nearly all of it.
@@ -77,12 +77,12 @@ The six questions in this week's article are from **1997**, before nearly all of
 
 U.S. adults who say they **ever** use it, 2026:
 
-| Age | YouTube | Facebook | Instagram | TikTok | Snapchat |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| **18–29** | 95% | 69% | 79% | 65% | 56% |
-| **30–49** | 91% | 78% | 64% | 45% | 33% |
-| **50–64** | 85% | 71% | 41% | 31% | 13% |
-| **65+** | 65% | 59% | 21% | 11% | 4% |
+| Age       | YouTube | Facebook | Instagram | TikTok | Snapchat |
+| --------- | :-----: | :------: | :-------: | :----: | :------: |
+| **18–29** |   95%   |   69%    |    79%    |  65%   |   56%    |
+| **30–49** |   91%   |   78%    |    64%    |  45%   |   33%    |
+| **50–64** |   85%   |   71%    |    41%    |  31%   |   13%    |
+| **65+**   |   65%   |   59%    |    21%    |  11%   |    4%    |
 
 Which one is the **most** different by age? Which is the **least**?
 
@@ -157,11 +157,11 @@ Angry posts get a lot of comments.
 
 ## Change one number
 
-| Change | Shown first |
-| --- | --- |
-| Nothing | An angry rant |
+| Change          | Shown first          |
+| --------------- | -------------------- |
+| Nothing         | An angry rant        |
 | `FRIEND = 2000` | **A friend's photo** |
-| `COMMENT = 0` | **A cat video** |
+| `COMMENT = 0`   | **A cat video**      |
 
 Same four posts. A different **choice**, and a different **day**.
 
@@ -173,13 +173,13 @@ Which would you pick? Which would make the most **money**?
 
 ## Built to keep you there
 
-| | What it does |
-| --- | --- |
-| **Endless scroll** | There's never a good place to **stop** |
-| **Autoplay** | You have to act to **quit**, not to go on |
-| **Notifications** | They bring you **back** |
-| **Streaks** | You lose something if you **skip** a day |
-| **Likes** | You check to see if there are **more** |
+|                    | What it does                              |
+| ------------------ | ----------------------------------------- |
+| **Endless scroll** | There's never a good place to **stop**    |
+| **Autoplay**       | You have to act to **quit**, not to go on |
+| **Notifications**  | They bring you **back**                   |
+| **Streaks**        | You lose something if you **skip** a day  |
+| **Likes**          | You check to see if there are **more**    |
 
 None of these is an accident. Which one works on **you**?
 

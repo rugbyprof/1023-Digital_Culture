@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 214" width="1168" height="214" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Raise the camera</title><desc id="d">With a laptop on the table, the camera looks up at you. Put it on a stack of books, and the camera is level with your eyes.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="214" fill="#fff"/>
+<text x="290" y="28" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">Looking up your nose</text>
+<circle cx="180" cy="90" r="34" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<path d="M122 194q0 -62 58 -62t58 62Z" fill="#79032b"/>
+<path d="M60 196H520" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M380 196L440 150L450 156L396 196Z" fill="#182637"/>
+<path d="M424 146L226 78" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="878" y="28" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">Eye to eye</text>
+<circle cx="768" cy="90" r="34" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<path d="M710 194q0 -62 58 -62t58 62Z" fill="#79032b"/>
+<path d="M648 196H1108" fill="none" stroke="#182637" stroke-width="4"/>
+<rect x="950" y="136" width="110" height="58" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1005" y="172" font-size="19" fill="#182637" text-anchor="middle" font-weight="700">books</text>
+<path d="M985 136L1010 70L1022 74L1000 136Z" fill="#182637"/>
+<path d="M1004 82L814 88" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+</svg>

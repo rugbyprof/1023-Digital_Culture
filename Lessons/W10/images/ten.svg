@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 296" width="1168" height="296" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A plan for ten slides</title><desc id="d">1: Title, names, class. 2: Outline, what's coming. 3: Hook, a story or question. 4: Background, what it is. 5: Point 1, how people use it. 6: Point 2, why: the culture. 7: Point 3, what it changed. 8: The other side, who it hurts. 9: So what?, your answer. 10: References, A to Z.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="296" fill="#fff"/>
+<rect x="20" y="10" width="212" height="128" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="34" y="40" font-size="20" fill="#455968" text-anchor="start" font-weight="700">1</text>
+<text x="126" y="82" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Title</text>
+<text x="126" y="112" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">names, class</text>
+<rect x="248" y="10" width="212" height="128" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="262" y="40" font-size="20" fill="#455968" text-anchor="start" font-weight="700">2</text>
+<text x="354" y="82" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Outline</text>
+<text x="354" y="112" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">what's coming</text>
+<rect x="476" y="10" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="490" y="40" font-size="20" fill="#455968" text-anchor="start" font-weight="700">3</text>
+<text x="582" y="82" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Hook</text>
+<text x="582" y="112" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">a story or question</text>
+<rect x="704" y="10" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="718" y="40" font-size="20" fill="#455968" text-anchor="start" font-weight="700">4</text>
+<text x="810" y="82" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Background</text>
+<text x="810" y="112" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">what it is</text>
+<rect x="932" y="10" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="946" y="40" font-size="20" fill="#455968" text-anchor="start" font-weight="700">5</text>
+<text x="1038" y="82" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Point 1</text>
+<text x="1038" y="112" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">how people use it</text>
+<rect x="20" y="156" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="34" y="186" font-size="20" fill="#455968" text-anchor="start" font-weight="700">6</text>
+<text x="126" y="228" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Point 2</text>
+<text x="126" y="258" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">why: the culture</text>
+<rect x="248" y="156" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="262" y="186" font-size="20" fill="#455968" text-anchor="start" font-weight="700">7</text>
+<text x="354" y="228" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">Point 3</text>
+<text x="354" y="258" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">what it changed</text>
+<rect x="476" y="156" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="490" y="186" font-size="20" fill="#455968" text-anchor="start" font-weight="700">8</text>
+<text x="582" y="228" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">The other side</text>
+<text x="582" y="258" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">who it hurts</text>
+<rect x="704" y="156" width="212" height="128" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="718" y="186" font-size="20" fill="#455968" text-anchor="start" font-weight="700">9</text>
+<text x="810" y="228" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">So what?</text>
+<text x="810" y="258" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">your answer</text>
+<rect x="932" y="156" width="212" height="128" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="946" y="186" font-size="20" fill="#455968" text-anchor="start" font-weight="700">10</text>
+<text x="1038" y="228" font-size="24" fill="#79032b" text-anchor="middle" font-weight="700">References</text>
+<text x="1038" y="258" font-size="18" fill="#182637" text-anchor="middle" font-weight="400">A to Z</text>
+</svg>

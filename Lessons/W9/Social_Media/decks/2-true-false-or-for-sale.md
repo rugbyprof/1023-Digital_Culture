@@ -5,7 +5,7 @@ size: 16:9
 paginate: true
 title: True, false, or for sale?
 description: How false stories spread, and four moves for checking them.
-footer: CMPS 1023   /   The Digital Culture
+footer: CMPS 1023 / The Digital Culture
 ---
 
 <!-- _class: cover -->
@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / SOCIAL MEDIA 2 OF 3
+### SOCIAL MEDIA 2 OF 3
 
 ## True, false, or for sale?
 
@@ -67,13 +67,13 @@ Researchers at MIT followed about **126,000** stories on Twitter, from 2006 to 2
 
 ## Five ways to fool you
 
-| | |
-| --- | --- |
-| **Old photo, new story** | It's real, but from another year or place |
-| **Cut short** | The next ten seconds would change what it means |
-| **Fake account** | One letter off from the real name |
-| **Made by AI** | A photo, a voice, or a video of something that never happened |
-| **A screenshot** | There's no link, so you can't check |
+|                          |                                                               |
+| ------------------------ | ------------------------------------------------------------- |
+| **Old photo, new story** | It's real, but from another year or place                     |
+| **Cut short**            | The next ten seconds would change what it means               |
+| **Fake account**         | One letter off from the real name                             |
+| **Made by AI**           | A photo, a voice, or a video of something that never happened |
+| **A screenshot**         | There's no link, so you can't check                           |
 
 Most of these start with something **real**.
 
@@ -83,12 +83,12 @@ Most of these start with something **real**.
 
 ## Four moves: SIFT
 
-| | | Ask |
-| --- | --- | --- |
-| **S** | **Stop** | Do I know who this is? How does it make me **feel**? |
-| **I** | **Investigate** the source | Who are they, and what do they want? |
-| **F** | **Find** better coverage | Is anyone I trust saying it too? |
-| **T** | **Trace** it back | Where did it come from **first**? |
+|       |                            | Ask                                                  |
+| ----- | -------------------------- | ---------------------------------------------------- |
+| **S** | **Stop**                   | Do I know who this is? How does it make me **feel**? |
+| **I** | **Investigate** the source | Who are they, and what do they want?                 |
+| **F** | **Find** better coverage   | Is anyone I trust saying it too?                     |
+| **T** | **Trace** it back          | Where did it come from **first**?                    |
 
 Notice what's **not** here: staring harder at the post.
 
@@ -115,9 +115,9 @@ People get **paid** to say they love things.
 
 In the U.S., they're supposed to **tell you**, in a way you can't miss.
 
-| Clear | Not clear |
-| --- | --- |
-| "Paid ad" at the start | `#sp` at the end |
+| Clear                        | Not clear                  |
+| ---------------------------- | -------------------------- |
+| "Paid ad" at the start       | `#sp` at the end           |
 | "They sent me this for free" | "Thanks to my friends at…" |
 
 **Free** stuff counts. So does being **family**.

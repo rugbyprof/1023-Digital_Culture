@@ -5,7 +5,7 @@ size: 16:9
 paginate: true
 title: You, online
 description: Well-being, your digital footprint, and using it on purpose.
-footer: CMPS 1023   /   The Digital Culture
+footer: CMPS 1023 / The Digital Culture
 ---
 
 <!-- _class: cover -->
@@ -16,7 +16,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 <!-- _class: title -->
 
-### CMPS 1023 / SOCIAL MEDIA 3 OF 3
+### SOCIAL MEDIA 3 OF 3
 
 ## You, online
 
@@ -28,13 +28,13 @@ Use it, without it using you.
 
 ## Good, and bad
 
-| It can help you | It can also |
-| --- | --- |
+| It can help you                  | It can also                             |
+| -------------------------------- | --------------------------------------- |
 | Keep up with **family** far away | Take the place of being **with** people |
-| Find people who **get** you | Make you feel **left out** |
-| **Learn** nearly anything | Teach you things that aren't **true** |
-| Start a **business**, or a cause | Turn everything into **selling** |
-| Get **help** in an emergency | Spread **panic** |
+| Find people who **get** you      | Make you feel **left out**              |
+| **Learn** nearly anything        | Teach you things that aren't **true**   |
+| Start a **business**, or a cause | Turn everything into **selling**        |
+| Get **help** in an emergency     | Spread **panic**                        |
 
 Both columns are true. Which one was **your** week?
 
@@ -79,11 +79,11 @@ What's something real that nobody ever **posts**?
 
 Your **digital footprint** is everything about you online.
 
-| | For example |
-| --- | --- |
-| You put it there **on purpose** | Posts, photos, comments |
-| You **didn't notice** | Location, searches, how long you watched |
-| **Someone else** did | Tags, group photos, a friend's story |
+|                                 | For example                              |
+| ------------------------------- | ---------------------------------------- |
+| You put it there **on purpose** | Posts, photos, comments                  |
+| You **didn't notice**           | Location, searches, how long you watched |
+| **Someone else** did            | Tags, group photos, a friend's story     |
 
 "Delete" doesn't mean it's gone. Somebody may have a **screenshot**.
 
@@ -107,12 +107,12 @@ So it isn't only about hiding things. What would you **want** them to find?
 
 ## Don't give this away
 
-| You post | Someone learns |
-| --- | --- |
-| "Two weeks at the beach!" | Your home is **empty** |
-| A photo of your new license | Your **address**, and your birthday |
-| "My first pet was Biscuit" | The answer to a **security question** |
-| Your ID badge | How to **copy** it |
+| You post                    | Someone learns                        |
+| --------------------------- | ------------------------------------- |
+| "Two weeks at the beach!"   | Your home is **empty**                |
+| A photo of your new license | Your **address**, and your birthday   |
+| "My first pet was Biscuit"  | The answer to a **security question** |
+| Your ID badge               | How to **copy** it                    |
 
 Post the beach **after** you get home.
 

@@ -161,7 +161,7 @@ The article is open access under a [Creative Commons Attribution-NonCommercial 2
 
 ## What's next
 
-**Next week:** choose a topic for your [presentation](<../W10/Presentation_Instructions_Online-Copy_(1).pdf>). It has to be about how technology and culture affect people, so anything in this lesson that made you want to argue is a good place to start.
+**Next week:** choose a topic for your [presentation](../W10/README.md). It has to be about how technology and culture affect people, so anything in this lesson that made you want to argue is a good place to start.
 
 ---
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 334" width="1168" height="334" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The same slide, before and after</title><desc id="d">On the left, a paragraph of eight lines. On the right, two short bullets and one big number, 194,000 households out of extreme poverty.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="334" fill="#fff"/>
+<text x="290" y="26" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">Too much</text>
+<text x="878" y="26" font-size="22" fill="#455968" text-anchor="middle" font-weight="700">Better</text>
+<rect x="20" y="40" width="540" height="280" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="40" y="76" font-size="22" fill="#79032b" text-anchor="start" font-weight="700">Mobile Money in Kenya</text>
+<text x="40" y="108" font-size="17" fill="#182637" text-anchor="start" font-weight="400">In March 2007 a phone company in Kenya started a service</text>
+<text x="40" y="133" font-size="17" fill="#182637" text-anchor="start" font-weight="400">that is called M-PESA and it lets a person send some money</text>
+<text x="40" y="158" font-size="17" fill="#182637" text-anchor="start" font-weight="400">to another person by using a phone, and it was used a lot</text>
+<text x="40" y="183" font-size="17" fill="#182637" text-anchor="start" font-weight="400">by people who had moved to the city for work and wanted</text>
+<text x="40" y="208" font-size="17" fill="#182637" text-anchor="start" font-weight="400">to send some of the money that they earned back home to</text>
+<text x="40" y="233" font-size="17" fill="#182637" text-anchor="start" font-weight="400">their families, and later on a study that was done found</text>
+<text x="40" y="258" font-size="17" fill="#182637" text-anchor="start" font-weight="400">that 194,000 households had been lifted out of extreme</text>
+<text x="40" y="283" font-size="17" fill="#182637" text-anchor="start" font-weight="400">poverty, which is about 2 percent of all the households.</text>
+<rect x="608" y="40" width="540" height="280" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="632" y="88" font-size="30" fill="#79032b" text-anchor="start" font-weight="700">Money home, by phone</text>
+<text x="632" y="142" font-size="25" fill="#182637" text-anchor="start" font-weight="400">•  Started 2007</text>
+<text x="632" y="182" font-size="25" fill="#182637" text-anchor="start" font-weight="400">•  City workers, family back home</text>
+<text x="632" y="266" font-size="56" fill="#182637" text-anchor="start" font-weight="700">194,000</text>
+<text x="632" y="300" font-size="22" fill="#182637" text-anchor="start" font-weight="400">households out of extreme poverty</text>
+</svg>
