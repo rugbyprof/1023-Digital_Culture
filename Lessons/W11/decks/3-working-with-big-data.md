@@ -203,9 +203,9 @@ Your group has to study **10,000** photos of birds from a wildlife camera.
 - Let the **computer** do the boring part, after a **small** test.
 - Big jobs get **split** across many computers.
 
-Next: keeping all this data **safe**.
+Next: working with data yourself, in **Excel**.
 
-<!-- If time is short, skip the version control and metadata slides. Next week is Cybersecurity. -->
+<!-- If time is short, skip the version control and metadata slides. Excel is also this week, and Exam 3 is next week. -->
 
 ---
 

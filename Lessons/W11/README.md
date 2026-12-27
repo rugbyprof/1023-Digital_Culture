@@ -175,7 +175,7 @@ Looked up in December 2026.
 
 ## What's next
 
-**Next week:** [Cybersecurity](../W12/README.md). How do you keep all this data private, correct, and there when you need it?
+**Next week:** Exam 3. Use the [topic list](../W12/CMPS_1023_Test_3_Topic_List.pdf) to study. It covers the culture article, [cybersecurity](../W10/Cybersecurity/README.md), big data, and [Excel](./Excel/README.md).
 
 ---
 

@@ -314,7 +314,7 @@ You get this text: *"Bank Alert: $900 was sent from your account. Not you? Sign 
 - Let your devices **update**. Keep a second copy.
 - Security jobs need more than programmers.
 
-Next: use the topic list to study for Test 3.
+Next: choosing a **topic** for your presentation.
 
 <!-- If time is short, skip the password math and the how to get started slide. Keep the five clues, reading the address, and MFA. -->
 

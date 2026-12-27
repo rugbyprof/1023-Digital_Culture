@@ -220,9 +220,9 @@ You're giving advice to someone who's **12**, and just got a first phone.
 - Online you show how you **appear** to live.
 - For the future: identity, other **cultures**, putting it **together**, and time to think.
 
-Next: choosing a **topic** for your presentation.
+Next: **cybersecurity**, and choosing a **topic** for your presentation.
 
-<!-- If time is short, skip the five minds and quantity isn't quality. Keep who's a digital native, the six characteristics, and the pushback. Week 10 is the presentation topic, and any slide in this lesson could turn into one. -->
+<!-- If time is short, skip the five minds and quantity isn't quality. Keep who's a digital native, the six characteristics, and the pushback. Week 10 is Cybersecurity and the presentation topic, and any slide in this lesson could turn into one. -->
 
 ---
 

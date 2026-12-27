@@ -116,7 +116,7 @@ So it isn't only about hiding things. What would you **want** them to find?
 
 Post the beach **after** you get home.
 
-<!-- The quizzes that ask for a first car or a childhood street are after the same thing as the third row. This comes back in Cybersecurity, week 12. -->
+<!-- The quizzes that ask for a first car or a childhood street are after the same thing as the third row. This comes back in Cybersecurity, next week. -->
 
 ---
 
@@ -195,7 +195,7 @@ Would you follow them for a **week**?
 
 Next: how **cultures** and technology change each other.
 
-<!-- If time is short, skip don't give this away, since it comes back in week 12. Next is the Cultures and Technology article. If you've already done that, next is choosing a presentation topic. -->
+<!-- If time is short, skip don't give this away, since it comes back next week. Next is the Cultures and Technology article. If you've already done that, next is Cybersecurity, and choosing a presentation topic. -->
 
 ---
 

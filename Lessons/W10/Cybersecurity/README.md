@@ -1,6 +1,6 @@
 # Cybersecurity
 
-**CMPS 1023 · The Digital Culture · Midwestern State University · Week 12**
+**CMPS 1023 · The Digital Culture · Midwestern State University · Week 10**
 
 What are we protecting, who from, and how? This lesson gives you the ideas and the words people use to talk about security, and four habits that protect you.
 
@@ -14,7 +14,9 @@ You don't need to know any programming for this one.
 | 2 | [Threats, attacks, and defenses](#2-threats-attacks-and-defenses) | [HTML](./decks/2-threats-and-defenses.html) · [PDF](./decks/2-threats-and-defenses.pdf) · [source](./decks/2-threats-and-defenses.md) |
 | 3 | [Protecting yourself](#3-protecting-yourself) | [HTML](./decks/3-protect-yourself.html) · [PDF](./decks/3-protect-yourself.pdf) · [source](./decks/3-protect-yourself.md) |
 
-**Studying for Test 3?** Parts 1 and 2 cover everything under *Cyber Security* on the [topic list](./CMPS_1023_Test_3_Topic_List.pdf). Part 3 is for you.
+**Studying for Test 3?** Parts 1 and 2 cover everything under *Cyber Security* on the [topic list](../../W12/CMPS_1023_Test_3_Topic_List.pdf). Part 3 is for you.
+
+**Also this week:** [choose a topic for your presentation](../README.md#1-choose-a-topic).
 
 After this lesson you should be able to:
 

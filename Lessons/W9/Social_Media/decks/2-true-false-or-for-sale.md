@@ -35,7 +35,7 @@ Be honest:
 1. What makes you **want** to share it?
 2. What makes you **doubt** it?
 
-<!-- Made up, and please don't try it. Wanting: it's useful, and surprising. Doubting: no names, all caps, exclamation points, and share before they take this down, which is meant to rush you. Compare with the phishing clues in week 12. -->
+<!-- Made up, and please don't try it. Wanting: it's useful, and surprising. Doubting: no names, all caps, exclamation points, and share before they take this down, which is meant to rush you. Compare with the phishing clues in week 10. -->
 
 ---
 

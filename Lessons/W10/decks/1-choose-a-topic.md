@@ -36,7 +36,7 @@ You'll teach the class about **one** technology, and the **people** who use it.
 
 There are **three weeks** between your topic and your slides. Use them. Exact dates are in D2L.
 
-<!-- Test 3 is in week 12, right in the middle, so tell them not to save all the research for week 13. The weeks come from the Fall schedule. Check them against the Spring one. -->
+<!-- Test 3 is in week 12, right in the middle, so tell them not to save all the research for week 13. These weeks match the Spring 2027 schedule. -->
 
 ---
 

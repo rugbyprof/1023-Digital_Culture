@@ -10,6 +10,8 @@ You'll choose a technology, find out how people use it and why, and teach the cl
 
 Exact due dates are in D2L.
 
+**Also in week 10:** the [Cybersecurity lesson](./Cybersecurity/README.md), which is on Test 3.
+
 ## The slides
 
 | Part | Topic | Use it | Slides |

@@ -158,7 +158,7 @@ Each piece is **harmless**. Together, they're nearly a **name**.
 
 Did you agree to that? When?
 
-<!-- Source: L. Sweeney, Simple Demographics Often Identify People Uniquely, 2000. She bought the voter list for Cambridge, Massachusetts, for twenty dollars. Say likely unique rather than always. This is confidentiality, and privacy, which come back next week in Cybersecurity. -->
+<!-- Source: L. Sweeney, Simple Demographics Often Identify People Uniquely, 2000. She bought the voter list for Cambridge, Massachusetts, for twenty dollars. Say likely unique rather than always. This is confidentiality, and privacy, from last week's Cybersecurity lesson. -->
 
 ---
 
