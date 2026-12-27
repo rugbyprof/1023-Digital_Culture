@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 340" width="1168" height="340" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Parameters and arguments</title><desc id="d">In def area(width, height), width and height are parameters. In size = area(4, 6), 4 and 6 are arguments. The function returns 24, which is stored in size.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="340" fill="#fff"/>
+<rect x="20" y="20" width="1128" height="300" rx="6" fill="#edf2f6" stroke="#edf2f6" stroke-width="2"/>
+<text x="60" y="104" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">def area(</text>
+<text x="222" y="104" font-size="30" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">width</text>
+<text x="312" y="104" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">, </text>
+<text x="348" y="104" font-size="30" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">height</text>
+<text x="456" y="104" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">):</text>
+<text x="60" y="152" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    return width * height</text>
+<text x="60" y="270" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">size = area(</text>
+<text x="276" y="270" font-size="30" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">4</text>
+<text x="294" y="270" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">, </text>
+<text x="330" y="270" font-size="30" fill="#79032b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">6</text>
+<text x="348" y="270" font-size="30" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">)</text>
+<text x="345" y="58" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">parameters</text>
+<text x="312" y="306" font-size="22" fill="#79032b" text-anchor="middle" font-weight="700">arguments</text>
+<text x="620" y="104" font-size="21" fill="#182637" text-anchor="start" font-weight="400">They receive the values: width gets 4, height gets 6.</text>
+<text x="620" y="152" font-size="21" fill="#182637" text-anchor="start" font-weight="400">It has a return with a value, so it's fruitful.</text>
+<text x="620" y="270" font-size="21" fill="#182637" text-anchor="start" font-weight="400">The call. The 24 comes back, and goes in size.</text>
+</svg>
