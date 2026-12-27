@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 258" width="1168" height="258" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Three kinds of switch</title><desc id="d">A vacuum tube is one switch, big and hot. A transistor is one switch, small and cool. A chip is many switches in one piece.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="258" fill="#fff"/>
+<path d="M154 150V60a40 40 0 0 1 80 0V150Z" fill="#edf2f6" stroke="#182637" stroke-width="3"/>
+<path d="M178 140V80H210V140" fill="none" stroke="#79032b" stroke-width="4"/>
+<path d="M170 150V176M194 150V176M218 150V176" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M550 120V96a34 34 0 0 1 68 0V120Z" fill="#182637"/>
+<path d="M564 120V176M584 120V176M604 120V176" fill="none" stroke="#182637" stroke-width="4"/>
+<rect x="924" y="84" width="100" height="70" rx="6" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<path d="M936 84V66M936 154V172" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M955 84V66M955 154V172" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M974 84V66M974 154V172" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M993 84V66M993 154V172" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M1012 84V66M1012 154V172" fill="none" stroke="#182637" stroke-width="4"/>
+<rect x="936" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="947.5" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="959" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="970.5" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="982" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="993.5" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="1005" y="96" width="6" height="6" fill="#79032b"/>
+<rect x="936" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="947.5" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="959" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="970.5" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="982" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="993.5" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="1005" y="108" width="6" height="6" fill="#79032b"/>
+<rect x="936" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="947.5" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="959" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="970.5" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="982" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="993.5" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="1005" y="120" width="6" height="6" fill="#79032b"/>
+<rect x="936" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="947.5" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="959" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="970.5" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="982" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="993.5" y="132" width="6" height="6" fill="#79032b"/>
+<rect x="1005" y="132" width="6" height="6" fill="#79032b"/>
+<path d="M300 110H470" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<path d="M690 110H860" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="194" y="212" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Vacuum tube</text>
+<text x="194" y="242" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">one switch, big and hot</text>
+<text x="584" y="212" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Transistor</text>
+<text x="584" y="242" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">one switch, small and cool</text>
+<text x="974" y="212" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Chip</text>
+<text x="974" y="242" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">many switches in one piece</text>
+</svg>

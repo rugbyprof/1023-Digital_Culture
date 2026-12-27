@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 180" width="1168" height="180" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">What a compiler does</title><desc id="d">A compiler turns a line such as total = a + b into 1s and 0s that the machine can run.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="180" fill="#fff"/>
+<rect x="20" y="20" width="330" height="110" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="185" y="85" font-size="28" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">total = a + b</text>
+<path d="M358 75H440" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="448" y="20" width="272" height="110" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="84" font-size="28" fill="#182637" text-anchor="middle" font-weight="700">Compiler</text>
+<path d="M728 75H810" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="818" y="20" width="330" height="110" rx="6" fill="#182637" stroke="#182637" stroke-width="2"/>
+<text x="983" y="66" font-size="25" fill="#fffaf3" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">10110000 0110</text>
+<text x="983" y="104" font-size="25" fill="#fffaf3" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">00000100 1101</text>
+<text x="185" y="162" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">A person can read it</text>
+<text x="584" y="162" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">A program that translates</text>
+<text x="983" y="162" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">The machine can run it</text>
+</svg>

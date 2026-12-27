@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 320" width="1168" height="320" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The Analytical Engine and a computer</title><desc id="d">The mill does the arithmetic, like the processor. The store holds the numbers, like the memory. The punched cards say what to do, like the program. The printer shows the answer, like the screen, printer.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="320" fill="#fff"/>
+<text x="170" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Analytical Engine</text>
+<text x="998" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Your computer</text>
+<rect x="20" y="42" width="300" height="56" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="170" y="79" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Mill</text>
+<path d="M330 70H836" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="450" y="48" width="268" height="44" fill="#fff"/>
+<text x="584" y="78" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">does the arithmetic</text>
+<rect x="848" y="42" width="300" height="56" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="998" y="79" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Processor</text>
+<rect x="20" y="110" width="300" height="56" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="170" y="147" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Store</text>
+<path d="M330 138H836" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="450" y="116" width="268" height="44" fill="#fff"/>
+<text x="584" y="146" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">holds the numbers</text>
+<rect x="848" y="110" width="300" height="56" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="998" y="147" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Memory</text>
+<rect x="20" y="178" width="300" height="56" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="170" y="215" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Punched cards</text>
+<path d="M330 206H836" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="450" y="184" width="268" height="44" fill="#fff"/>
+<text x="584" y="214" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">say what to do</text>
+<rect x="848" y="178" width="300" height="56" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="998" y="215" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Program</text>
+<rect x="20" y="246" width="300" height="56" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="170" y="283" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Printer</text>
+<path d="M330 274H836" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="450" y="252" width="268" height="44" fill="#fff"/>
+<text x="584" y="282" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">shows the answer</text>
+<rect x="848" y="246" width="300" height="56" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="998" y="283" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Screen, printer</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 262" width="1168" height="262" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">From an idea to a computer</title><desc id="d">1837: Analytical Engine, Babbage. 1843: A program, Lovelace. 1936: Universal machine, Turing. 1941: Z3, Zuse. 1944: Colossus, Bletchley Park. 1946: ENIAC, shown to the public. 1949: EDSAC, Cambridge.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="262" fill="#fff"/>
+<path d="M20 140H1148" fill="none" stroke="#455968" stroke-width="4"/>
+<circle cx="110" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="110" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1837</text>
+<text x="110" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Analytical Engine</text>
+<text x="110" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Babbage</text>
+<circle cx="268" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="268" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1843</text>
+<text x="268" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">A program</text>
+<text x="268" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Lovelace</text>
+<circle cx="426" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="426" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1936</text>
+<text x="426" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Universal machine</text>
+<text x="426" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Turing</text>
+<circle cx="584" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1941</text>
+<text x="584" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Z3</text>
+<text x="584" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Zuse</text>
+<circle cx="742" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="742" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1944</text>
+<text x="742" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Colossus</text>
+<text x="742" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Bletchley Park</text>
+<circle cx="900" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="900" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1946</text>
+<text x="900" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">ENIAC</text>
+<text x="900" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">shown to the public</text>
+<circle cx="1058" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1058" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1949</text>
+<text x="1058" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">EDSAC</text>
+<text x="1058" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Cambridge</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 262" width="1168" height="262" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">From one computer to millions</title><desc id="d">1951: UNIVAC, LEO, for sale, for business. 1953: IBM 650, mass-produced. 1957: FORTRAN, easier to program. 1958: First chip, Kilby. 1959: A better chip, Noyce. 1969: The Moon, Apollo 11. 1977: Apple II, at home.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="262" fill="#fff"/>
+<path d="M20 140H1148" fill="none" stroke="#455968" stroke-width="4"/>
+<circle cx="110" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="110" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1951</text>
+<text x="110" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">UNIVAC, LEO</text>
+<text x="110" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">for sale, for business</text>
+<circle cx="268" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="268" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1953</text>
+<text x="268" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">IBM 650</text>
+<text x="268" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">mass-produced</text>
+<circle cx="426" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="426" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1957</text>
+<text x="426" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">FORTRAN</text>
+<text x="426" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">easier to program</text>
+<circle cx="584" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1958</text>
+<text x="584" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">First chip</text>
+<text x="584" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Kilby</text>
+<circle cx="742" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="742" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1959</text>
+<text x="742" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">A better chip</text>
+<text x="742" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Noyce</text>
+<circle cx="900" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="900" y="184" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1969</text>
+<text x="900" y="214" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">The Moon</text>
+<text x="900" y="240" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">Apollo 11</text>
+<circle cx="1058" cy="140" r="11" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1058" y="52" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1977</text>
+<text x="1058" y="82" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Apple II</text>
+<text x="1058" y="108" font-size="18" fill="#455968" text-anchor="middle" font-weight="400">at home</text>
+</svg>
