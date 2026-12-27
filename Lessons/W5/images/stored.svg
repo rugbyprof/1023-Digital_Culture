@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 200" width="1168" height="200" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The stored program</title><desc id="d">Before, the program was cables and switches outside the memory. After, the program and the data are both in memory.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="200" fill="#fff"/>
+<text x="20" y="28" font-size="23" fill="#455968" text-anchor="start" font-weight="700">Before</text>
+<text x="640" y="28" font-size="23" fill="#455968" text-anchor="start" font-weight="700">After</text>
+<rect x="20" y="44" width="230" height="140" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="135" y="104" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Program</text>
+<text x="135" y="138" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">cables, switches</text>
+<path d="M258 114H310" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<rect x="318" y="44" width="230" height="140" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="433" y="122" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Machine</text>
+<path d="M594 20V190" fill="none" stroke="#bdccd5" stroke-width="4"/>
+<rect x="640" y="44" width="270" height="140" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="775" y="80" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Memory</text>
+<rect x="658" y="96" width="112" height="70" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="714" y="138" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">program</text>
+<rect x="780" y="96" width="112" height="70" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="836" y="138" font-size="21" fill="#79032b" text-anchor="middle" font-weight="700">data</text>
+<path d="M918 114H970" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="978" y="44" width="170" height="140" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1063" y="122" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Machine</text>
+</svg>

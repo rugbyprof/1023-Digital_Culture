@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 306" width="1168" height="306" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">One number, three bases</title><desc id="d">109 in decimal is 1101101 in binary and 6D in hex. Use place values between decimal and binary, place values of 16 and 1 between decimal and hex, and groups of four bits between binary and hex.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="306" fill="#fff"/>
+<defs><marker id="g2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect x="444" y="16" width="280" height="84" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="54" font-size="32" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">109</text>
+<text x="584" y="86" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">decimal, base 10</text>
+<rect x="20" y="206" width="280" height="84" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="160" y="244" font-size="32" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">1101101</text>
+<text x="160" y="276" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">binary, base 2</text>
+<rect x="868" y="206" width="280" height="84" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1008" y="244" font-size="32" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">6D</text>
+<text x="1008" y="276" font-size="20" fill="#455968" text-anchor="middle" font-weight="700">hex, base 16</text>
+<path d="M436 84L240 198" fill="none" stroke="#455968" stroke-width="4" marker-start="url(#g2)" marker-end="url(#g)"/>
+<path d="M732 84L928 198" fill="none" stroke="#455968" stroke-width="4" marker-start="url(#g2)" marker-end="url(#g)"/>
+<path d="M308 248H860" fill="none" stroke="#455968" stroke-width="4" marker-start="url(#g2)" marker-end="url(#g)"/>
+<text x="300" y="110" font-size="21" fill="#182637" text-anchor="end" font-weight="700">place values</text>
+<text x="300" y="136" font-size="20" fill="#455968" text-anchor="end" font-weight="400">64 32 16 8 4 2 1</text>
+<text x="868" y="110" font-size="21" fill="#182637" text-anchor="start" font-weight="700">place values</text>
+<text x="868" y="136" font-size="20" fill="#455968" text-anchor="start" font-weight="400">16 and 1</text>
+<text x="584" y="230" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">groups of four bits</text>
+</svg>

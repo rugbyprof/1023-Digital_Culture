@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 172" width="1168" height="172" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Six topics, in order</title><desc id="d">1830s, Charles Babbage, Analytical Engine. 1843, Ada Lovelace, a program for it. 1936, Universal machine, Alan Turing. 1945, John von Neumann, stored program. 1950, Turing Test, can it seem human?. 1951, UNIVAC, made to be sold. The spaces between dates are not to scale.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="172" fill="#fff"/>
+<path d="M30 78H1138" stroke="#455968" stroke-width="4"/>
+<text x="104" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1830s</text>
+<circle cx="104" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="104" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Charles Babbage</text>
+<text x="104" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">Analytical Engine</text>
+<text x="296" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1843</text>
+<circle cx="296" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="296" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Ada Lovelace</text>
+<text x="296" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">a program for it</text>
+<text x="488" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1936</text>
+<circle cx="488" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="488" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Universal machine</text>
+<text x="488" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">Alan Turing</text>
+<text x="680" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1945</text>
+<circle cx="680" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="680" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">John von Neumann</text>
+<text x="680" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">stored program</text>
+<text x="872" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1950</text>
+<circle cx="872" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="872" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">Turing Test</text>
+<text x="872" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">can it seem human?</text>
+<text x="1064" y="44" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">1951</text>
+<circle cx="1064" cy="78" r="12" fill="#ffc039" stroke="#182637" stroke-width="3"/>
+<text x="1064" y="124" font-size="20" fill="#182637" text-anchor="middle" font-weight="700">UNIVAC</text>
+<text x="1064" y="152" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">made to be sold</text>
+</svg>

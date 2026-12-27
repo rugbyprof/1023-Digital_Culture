@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 264" width="1168" height="264" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">The Turing Test</title><desc id="d">A judge types questions to a person and to a computer without seeing either one, and has to say which is which.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="264" fill="#fff"/>
+<rect x="20" y="85" width="250" height="90" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="145" y="122" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">The judge</text>
+<text x="145" y="153" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">types questions</text>
+<path d="M278 112C420 60 480 45 660 45" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M278 148C420 200 480 215 660 215" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)" marker-start="url(#g)"/>
+<rect x="560" y="0" width="14" height="260" fill="#182637"/>
+<text x="540" y="134" font-size="20" fill="#455968" text-anchor="end" font-weight="700">can't see</text>
+<rect x="670" y="10" width="330" height="74" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="835" y="56" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">A person</text>
+<rect x="670" y="178" width="330" height="74" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="835" y="224" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">A computer</text>
+<text x="1024" y="138" font-size="22" fill="#182637" text-anchor="start" font-weight="700">Which is</text>
+<text x="1024" y="166" font-size="22" fill="#182637" text-anchor="start" font-weight="700">which?</text>
+</svg>
