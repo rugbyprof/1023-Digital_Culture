@@ -18,7 +18,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 ### CULTURES AND TECHNOLOGY 1 OF 3
 
-## What is culture for ?
+## What is culture for?
 
 And what happens to it when something new shows up?
 
