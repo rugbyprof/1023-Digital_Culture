@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 256" width="1168" height="256" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Eight security words on a food truck</title><desc id="d">System resource: The cash box. Vulnerability: A window that won't lock. Adversary: A thief. Threat: Someone could take it. Risk: Likely at night, $300. Attack: A thief climbs in. Countermeasure: A new window lock. Security policy: No cash left overnight.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="256" fill="#fff"/>
+<rect x="20" y="12" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="155" y="56" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">System resource</text>
+<text x="155" y="92" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">The cash box</text>
+<rect x="306" y="12" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="441" y="56" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Vulnerability</text>
+<text x="441" y="92" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">A window that won't lock</text>
+<rect x="592" y="12" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="727" y="56" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Adversary</text>
+<text x="727" y="92" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">A thief</text>
+<rect x="878" y="12" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1013" y="56" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Threat</text>
+<text x="1013" y="92" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">Someone could take it</text>
+<rect x="20" y="134" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="155" y="178" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Risk</text>
+<text x="155" y="214" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">Likely at night, $300</text>
+<rect x="306" y="134" width="270" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="441" y="178" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Attack</text>
+<text x="441" y="214" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">A thief climbs in</text>
+<rect x="592" y="134" width="270" height="106" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="727" y="178" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Countermeasure</text>
+<text x="727" y="214" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">A new window lock</text>
+<rect x="878" y="134" width="270" height="106" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1013" y="178" font-size="25" fill="#182637" text-anchor="middle" font-weight="700">Security policy</text>
+<text x="1013" y="214" font-size="21" fill="#182637" text-anchor="middle" font-weight="400">No cash left overnight</text>
+</svg>

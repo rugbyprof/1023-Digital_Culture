@@ -18,7 +18,7 @@ footer: CMPS 1023   /   The Digital Culture
 
 ### CULTURES AND TECHNOLOGY 1 OF 3
 
-## What is culture for?
+## What is culture for ?
 
 And what happens to it when something new shows up?
 
@@ -118,11 +118,11 @@ The group fits it into what it **already knows**. And that **changes** what was 
 
 > Technical revolutions have also turned out to be cultural revolutions.
 
-| The invention | What else changed |
-| --- | --- |
-| The **wheel** | How far you could carry things, and who you met |
-| **Writing** | You could learn from someone who was gone |
-| The **steam engine** | Where people lived, and when they worked |
+| The invention        | What else changed                               |
+| -------------------- | ----------------------------------------------- |
+| The **wheel**        | How far you could carry things, and who you met |
+| **Writing**          | You could learn from someone who was gone       |
+| The **steam engine** | Where people lived, and when they worked        |
 
 To her, technology includes the **people** who use it, and what they **know**.
 
@@ -173,12 +173,12 @@ Technology changes **fast**. Culture and values change **slowly**. We live in th
 
 New technologies change **four** things:
 
-| | For example |
-| --- | --- |
-| **Space** | You can be in class from your kitchen |
-| **Time** | You expect an answer right now |
-| **Relationships** | You have friends you've never met |
-| **Communication** | One emoji can be a whole reply |
+|                   | For example                           |
+| ----------------- | ------------------------------------- |
+| **Space**         | You can be in class from your kitchen |
+| **Time**          | You expect an answer right now        |
+| **Relationships** | You have friends you've never met     |
+| **Communication** | One emoji can be a whole reply        |
 
 But the rest of the culture is **still there**, right alongside.
 
