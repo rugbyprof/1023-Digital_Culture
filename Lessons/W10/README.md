@@ -68,7 +68,7 @@ Working with (and who does what):
 
 ### Sources
 
-Start with [Moffett Library](https://msutexas.edu/library/), the [Pew Research Center](https://www.pewresearch.org/), universities, museums, and news sites. Wikipedia is fine for a first look. Then use the sources at the bottom of its page. If you aren't sure about something, use [SIFT](../W9/Social_Media/README.md#four-moves-sift).
+Start with [Moffett Library](https://msutexas.edu/library/), the [Pew Research Center](https://www.pewresearch.org/), universities, museums, and news sites. Wikipedia is fine for a first look. Then use the sources at the bottom of its page. If you aren't sure about something, use [SIFT](../W09/Social_Media/README.md#four-moves-sift).
 
 If an AI chatbot suggests a source, open it. Chatbots can make up sources that look real.
 

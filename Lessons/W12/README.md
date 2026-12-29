@@ -23,9 +23,9 @@ Go down the list. If you aren't sure about one, follow the link.
 
 | You should be able to | Go back to |
 | --- | --- |
-| Say why culture is essential, according to the author | [Week 9, the article](../W9/README.md#reading-guide), page 4 |
-| Say who digital natives are, and name their questionable characteristics | [Week 9, digital natives](../W9/decks/3-digital-natives.pdf), and pages 11 and 12 of the article |
-| Take a position on something in the article, and defend it | [Week 9, how to defend a position](../W9/README.md#how-to-defend-a-position) |
+| Say why culture is essential, according to the author | [Week 9, the article](../W09/README.md#reading-guide), page 4 |
+| Say who digital natives are, and name their questionable characteristics | [Week 9, digital natives](../W09/decks/3-digital-natives.pdf), and pages 11 and 12 of the article |
+| Take a position on something in the article, and defend it | [Week 9, how to defend a position](../W09/README.md#how-to-defend-a-position) |
 | Name the four Vs, and give an example of each | [Week 11, what is big data?](../W11/README.md#1-what-is-big-data) |
 | Explain how big data is used | [Week 11, how it's used](../W11/README.md#2-how-big-data-is-used) |
 | Name the parts of the CIA triad, and say which one was lost | [Week 10, what are we protecting?](../W10/Cybersecurity/README.md#1-what-are-we-protecting) |

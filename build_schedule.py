@@ -1,4 +1,4 @@
-# Builds 1023_Online_Schedule_Spring_2027.pdf, in the same style as the W1 handouts.
+# Builds 1023_Online_Schedule_Spring_2027.pdf, in the same style as the W01 handouts.
 # Needs: pip install reportlab
 #
 # To change the schedule, edit WEEKS and run this again.
@@ -75,7 +75,7 @@ def calendar(x, y):
 
 
 # ---------- the top of the page
-c.drawImage(str(BASE / 'Lessons' / 'W3' / 'msu-header.png'), 42, 733, width=151.8, height=51, preserveAspectRatio=True, mask='auto')
+c.drawImage(str(BASE / 'Lessons' / 'W03' / 'msu-header.png'), 42, 733, width=151.8, height=51, preserveAspectRatio=True, mask='auto')
 c.setFillColor(MAROON)
 c.setFont('Helvetica-Bold', 10)
 c.drawRightString(570, 765, 'CMPS 1023   /   The Digital Culture')

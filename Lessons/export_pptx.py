@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Export Marp decks as editable PowerPoint files, with text that doesn't wrap.
 
-    python3 export_pptx.py W6/decks/1-while.md     one deck (or list several)
-    python3 export_pptx.py W6                      every deck in a folder
+    python3 export_pptx.py W06/decks/1-while.md     one deck (or list several)
+    python3 export_pptx.py W06                      every deck in a folder
     python3 export_pptx.py some.pptx               only fix a file you already have
 
 Each deck runs this from its own folder:

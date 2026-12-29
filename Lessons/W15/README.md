@@ -59,10 +59,10 @@ Answer the question. "I didn't find that" is a good answer, too.
 
 | If you want to look again at | Go to |
 | --- | --- |
-| Binary and hex | [Week 1](../W1/README.md) |
-| Where computers came from | [Week 2](../W2/README.md) |
-| Python | [Week 3](../W3/README.md), [4](../W4/README.md), [6](../W6/README.md), and [7](../W7/README.md) |
-| Culture, and social media | [Week 9](../W9/README.md), and [Social Media](../W9/Social_Media/README.md) |
+| Binary and hex | [Week 1](../W01/README.md) |
+| Where computers came from | [Week 2](../W02/README.md) |
+| Python | [Week 3](../W03/README.md), [4](../W04/README.md), [6](../W06/README.md), and [7](../W07/README.md) |
+| Culture, and social media | [Week 9](../W09/README.md), and [Social Media](../W09/Social_Media/README.md) |
 | Staying safe | [Cybersecurity](../W10/Cybersecurity/README.md) |
 | Big data, and Excel | [Week 11](../W11/README.md), and [Excel](../W11/Excel/README.md) |
 | Making a presentation | [Week 10](../W10/README.md), [13](../W13/README.md), and [14](../W14/README.md) |

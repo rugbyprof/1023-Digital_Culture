@@ -1,8 +1,8 @@
 // Turns the lesson pages into PDFs for D2L, in the same style as the syllabus.
 //
 //   node build_pdfs.mjs                    every page
-//   node build_pdfs.mjs W6 W9/README.md    only these
-//   node build_pdfs.mjs --no-answers W6    leave out the page of answers
+//   node build_pdfs.mjs W06 W09/README.md    only these
+//   node build_pdfs.mjs --no-answers W06    leave out the page of answers
 //
 // Each PDF goes next to its .md file, and replaces the old one.
 // Edit the .md, not the PDF. Needs Chrome, and "npm ci" in at least one lesson folder.
@@ -19,16 +19,16 @@ const GITHUB = 'https://github.com/rugbyprof/1023-Digital_Culture/blob/main/';
 
 // [the page, the label at the top right, the picture, the PDF's name]
 const PAGES = [
-  ['W1/README.md', 'Week 1', 'Lessons/W1/number-base-conversion-graphic_2.png', 'Week_01_Number_Conversions'],
-  ['W2/README.md', 'Week 2', 'images/topics/history.svg', 'Week_02_History_of_Computing'],
-  ['W3/README.md', 'Week 3', 'images/topics/python.svg', 'Week_03_Intro_to_Python'],
-  ['W4/README.md', 'Week 4', 'images/topics/decisions.svg', 'Week_04_Logic_and_Conditionals'],
-  ['W5/README.md', 'Week 5', 'images/topics/test-1.svg', 'Week_05_Test_1_Review'],
-  ['W6/README.md', 'Weeks 6 and 7', 'images/topics/loops.svg', 'Week_06_Loops'],
-  ['W7/README.md', 'Week 7', 'images/topics/functions.svg', 'Week_07_Functions'],
-  ['W8/README.md', 'Week 8', 'images/topics/test-2.svg', 'Week_08_Test_2_Review'],
-  ['W9/README.md', 'Week 9', 'images/topics/culture.svg', 'Week_09_Cultures_and_Technology'],
-  ['W9/Social_Media/README.md', 'Week 9', 'images/digital-culture-syllabus-graphic.png', 'Week_09_Social_Media'],
+  ['W01/README.md', 'Week 1', 'Lessons/W01/number-base-conversion-graphic_2.png', 'Week_01_Number_Conversions'],
+  ['W02/README.md', 'Week 2', 'images/topics/history.svg', 'Week_02_History_of_Computing'],
+  ['W03/README.md', 'Week 3', 'images/topics/python.svg', 'Week_03_Intro_to_Python'],
+  ['W04/README.md', 'Week 4', 'images/topics/decisions.svg', 'Week_04_Logic_and_Conditionals'],
+  ['W05/README.md', 'Week 5', 'images/topics/test-1.svg', 'Week_05_Test_1_Review'],
+  ['W06/README.md', 'Weeks 6 and 7', 'images/topics/loops.svg', 'Week_06_Loops'],
+  ['W07/README.md', 'Week 7', 'images/topics/functions.svg', 'Week_07_Functions'],
+  ['W08/README.md', 'Week 8', 'images/topics/test-2.svg', 'Week_08_Test_2_Review'],
+  ['W09/README.md', 'Week 9', 'images/topics/culture.svg', 'Week_09_Cultures_and_Technology'],
+  ['W09/Social_Media/README.md', 'Week 9', 'images/digital-culture-syllabus-graphic.png', 'Week_09_Social_Media'],
   ['W10/README.md', 'Weeks 10 to 15', 'images/Maroon_Globe_Golden_Digital_Orbits.png', 'Week_10_Your_Presentation'],
   ['W10/TOPICS.md', 'Week 10', 'images/Maroon_Globe_Golden_Digital_Orbits.png', 'Week_10_Presentation_Topics'],
   ['W10/Cybersecurity/README.md', 'Week 10', 'images/topics/security.svg', 'Week_10_Cybersecurity'],
@@ -161,7 +161,7 @@ const wanted = args.filter(a => !a.startsWith('--')).map(a => a.replace(/^\.\//,
 const pages = PAGES.filter(([p]) => !wanted.length || wanted.some(w => p === w || p.startsWith(w + '/')));
 if (!pages.length) throw Error('No pages match: ' + wanted.join(' '));
 
-const logo = dataUri(join(LESSONS, 'W3', 'msu-header.png'));
+const logo = dataUri(join(LESSONS, 'W03', 'msu-header.png'));
 const browser = await puppeteer.launch({channel: 'chrome', headless: true});
 try {
   const waiting = [...pages];

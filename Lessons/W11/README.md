@@ -4,7 +4,7 @@
 
 What makes data "big"? Who uses it, and what for? And how do you know when not to believe it?
 
-You don't need any programming for this lesson. Two short example programs use what you learned in [functions](../W7/README.md) and [loops](../W6/README.md).
+You don't need any programming for this lesson. Two short example programs use what you learned in [functions](../W07/README.md) and [loops](../W06/README.md).
 
 ## The slides
 

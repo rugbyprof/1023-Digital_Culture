@@ -3,7 +3,7 @@
 //   npm run figures
 //
 // Gold is what's happening now.
-// Copies from other lessons: pattern-2.svg (W9), cia-all.svg and aspects.svg (W10), v-all.svg and pipeline.svg (W11).
+// Copies from other lessons: pattern-2.svg (W09), cia-all.svg and aspects.svg (W10), v-all.svg and pipeline.svg (W11).
 import {writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
