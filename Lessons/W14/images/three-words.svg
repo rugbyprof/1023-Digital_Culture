@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 246" width="1168" height="246" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Three words, not a script</title><desc id="d">On the left, a script of four lines. On the right, a card for slide 4 with three words: 2007, basic, free. You say the rest.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="246" fill="#fff"/>
+<text x="290" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">A script</text>
+<text x="878" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">A card</text>
+<rect x="20" y="40" width="540" height="190" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="40" y="84" font-size="21" fill="#455968" text-anchor="start" font-weight="400">"M-PESA was started in 2007 by a phone company</text>
+<text x="40" y="118" font-size="21" fill="#455968" text-anchor="start" font-weight="400">called Safaricom. It was made to work on basic</text>
+<text x="40" y="152" font-size="21" fill="#455968" text-anchor="start" font-weight="400">phones, and the company gave the SIM card away</text>
+<text x="40" y="186" font-size="21" fill="#455968" text-anchor="start" font-weight="400">for free. The slogan was three words long..."</text>
+<rect x="608" y="40" width="540" height="190" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="632" y="80" font-size="21" fill="#455968" text-anchor="start" font-weight="700">Slide 4</text>
+<text x="878" y="148" font-size="42" fill="#79032b" text-anchor="middle" font-weight="700">2007 · basic · free</text>
+<text x="878" y="198" font-size="22" fill="#182637" text-anchor="middle" font-weight="400">You say the rest</text>
+</svg>

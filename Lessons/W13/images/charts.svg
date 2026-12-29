@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 258" width="1168" height="258" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Which chart to use</title><desc id="d">Columns: compare a few things. Line: change over time. Pie: parts of one whole. Big number: just one thing.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="258" fill="#fff"/>
+<rect x="20" y="10" width="252" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="146" y="214" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Columns</text>
+<text x="146" y="244" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">compare a few things</text>
+<rect x="312" y="10" width="252" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="438" y="214" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Line</text>
+<text x="438" y="244" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">change over time</text>
+<rect x="604" y="10" width="252" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="730" y="214" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Pie</text>
+<text x="730" y="244" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">parts of one whole</text>
+<rect x="896" y="10" width="252" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="1022" y="214" font-size="25" fill="#79032b" text-anchor="middle" font-weight="700">Big number</text>
+<text x="1022" y="244" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">just one thing</text>
+<rect x="60" y="104" width="46" height="60" fill="#79032b"/>
+<rect x="122" y="69" width="46" height="95" fill="#79032b"/>
+<rect x="184" y="34" width="46" height="130" fill="#ffc039"/>
+<path d="M44 164H248" fill="none" stroke="#182637" stroke-width="4"/>
+<path d="M344 148L400 128L456 82L526 42" fill="none" stroke="#79032b" stroke-width="6"/>
+<circle cx="526" cy="42" r="10" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<path d="M336 164H540" fill="none" stroke="#182637" stroke-width="4"/>
+<circle cx="730" cy="95" r="66" fill="#79032b"/>
+<path d="M730 95V29A66 66 0 0 1 796 95Z" fill="#ffc039"/>
+<text x="1022" y="118" font-size="54" fill="#79032b" text-anchor="middle" font-weight="700">194,000</text>
+</svg>

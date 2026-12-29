@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 236" width="1168" height="236" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">By Paragraph</title><desc id="d">The Effect Options menu says As One Object, All at Once, and By Paragraph. By Paragraph is chosen. The three bullets on the slide are numbered 1, 2, and 3, one for each click.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="236" fill="#fff"/>
+<text x="230" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Effect Options</text>
+<rect x="40" y="40" width="380" height="180" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="76" y="82" font-size="25" fill="#182637" text-anchor="start" font-weight="400">As One Object</text>
+<text x="76" y="138" font-size="25" fill="#182637" text-anchor="start" font-weight="400">All at Once</text>
+<rect x="50" y="162" width="360" height="48" rx="6" fill="#ffc039"/>
+<text x="76" y="194" font-size="25" fill="#182637" text-anchor="start" font-weight="700">By Paragraph</text>
+<path d="M436 130H520" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="842" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Your slide</text>
+<rect x="536" y="40" width="612" height="180" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="556" y="54" width="38" height="36" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="575" y="80" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="620" y="80" font-size="25" fill="#182637" text-anchor="start" font-weight="400">•  Made for basic phones</text>
+<rect x="556" y="108" width="38" height="36" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="575" y="134" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">2</text>
+<text x="620" y="134" font-size="25" fill="#182637" text-anchor="start" font-weight="400">•  Free SIM card</text>
+<rect x="556" y="162" width="38" height="36" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="575" y="188" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">3</text>
+<text x="620" y="188" font-size="25" fill="#182637" text-anchor="start" font-weight="400">•  A shop near everyone</text>
+</svg>

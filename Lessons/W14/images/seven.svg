@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 146" width="1168" height="146" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Seven minutes</title><desc id="d">Hook, 1 minute. Background, 1 minute. Three points, 3 minutes. The other side, 1 minute. Your answer, 1 minute. That is 7 minutes.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="146" fill="#fff"/>
+<rect x="20" y="40" width="161.14285714285714" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="100.57142857142857" y="82" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">Hook</text>
+<text x="100.57142857142857" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">1 min</text>
+<text x="20" y="24" font-size="18" fill="#455968" text-anchor="start" font-weight="700">0:00</text>
+<rect x="181.14285714285714" y="40" width="161.14285714285714" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="261.7142857142857" y="82" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">Background</text>
+<text x="261.7142857142857" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">1 min</text>
+<text x="181.14285714285714" y="24" font-size="18" fill="#455968" text-anchor="start" font-weight="700">1:00</text>
+<rect x="342.2857142857143" y="40" width="483.4285714285714" height="92" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="82" font-size="26" fill="#79032b" text-anchor="middle" font-weight="700">Your three points</text>
+<text x="584" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">3 min, 1 each</text>
+<text x="342.2857142857143" y="24" font-size="18" fill="#455968" text-anchor="start" font-weight="700">2:00</text>
+<rect x="825.7142857142857" y="40" width="161.14285714285714" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="906.2857142857142" y="82" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">Other side</text>
+<text x="906.2857142857142" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">1 min</text>
+<text x="825.7142857142857" y="24" font-size="18" fill="#455968" text-anchor="start" font-weight="700">5:00</text>
+<rect x="986.8571428571428" y="40" width="161.14285714285714" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1067.4285714285713" y="82" font-size="20" fill="#79032b" text-anchor="middle" font-weight="700">Answer</text>
+<text x="1067.4285714285713" y="112" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">1 min</text>
+<text x="986.8571428571428" y="24" font-size="18" fill="#455968" text-anchor="start" font-weight="700">6:00</text>
+<text x="1148" y="24" font-size="18" fill="#455968" text-anchor="end" font-weight="700">7:00</text>
+</svg>

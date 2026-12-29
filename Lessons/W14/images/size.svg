@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 132" width="1168" height="132" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">How big is the video?</title><desc id="d">8 minutes is 480 seconds. Times 5 million bits every second is 2,400,000,000 bits. Divide by 8 to get 300 million bytes, or 300 megabytes.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="132" fill="#fff"/>
+<rect x="20" y="14" width="252" height="104" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="146" y="60" font-size="28" fill="#79032b" text-anchor="middle" font-weight="700">8 minutes</text>
+<text x="146" y="94" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">480 seconds</text>
+<text x="292" y="78" font-size="32" fill="#455968" text-anchor="middle" font-weight="700">×</text>
+<rect x="312" y="14" width="252" height="104" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="438" y="60" font-size="28" fill="#79032b" text-anchor="middle" font-weight="700">5 million bits</text>
+<text x="438" y="94" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">every second</text>
+<text x="584" y="78" font-size="32" fill="#455968" text-anchor="middle" font-weight="700">=</text>
+<rect x="604" y="14" width="252" height="104" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="730" y="60" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">2,400,000,000</text>
+<text x="730" y="94" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">bits</text>
+<text x="876" y="78" font-size="32" fill="#455968" text-anchor="middle" font-weight="700">→</text>
+<rect x="896" y="14" width="252" height="104" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="1022" y="60" font-size="28" fill="#79032b" text-anchor="middle" font-weight="700">300 MB</text>
+<text x="1022" y="94" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">divide by 8 bits</text>
+</svg>

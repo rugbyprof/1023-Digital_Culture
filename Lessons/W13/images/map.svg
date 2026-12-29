@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 226" width="1168" height="226" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">One country at a time</title><desc id="d">A map with three places. The first click shows 20 percent, the second shows 45 percent, and the third shows 70 percent. The numbers are made up.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="226" fill="#fff"/>
+<text x="188" y="24" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Click 1</text>
+<rect x="20" y="36" width="336" height="176" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M44 112C60 44 150 86 210 60S344 50 332 120S246 204 170 192S38 170 44 112Z" fill="#edf2f6" stroke="#bdccd5" stroke-width="2"/>
+<circle cx="104" cy="116" r="32" fill="#ffc039"/>
+<text x="104" y="124" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">20%</text>
+<path d="M362 124H408" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="584" y="24" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Click 2</text>
+<rect x="416" y="36" width="336" height="176" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M440 112C456 44 546 86 606 60S740 50 728 120S642 204 566 192S434 170 440 112Z" fill="#edf2f6" stroke="#bdccd5" stroke-width="2"/>
+<circle cx="500" cy="116" r="32" fill="#79032b"/>
+<text x="500" y="124" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">20%</text>
+<circle cx="606" cy="150" r="32" fill="#ffc039"/>
+<text x="606" y="158" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">45%</text>
+<path d="M758 124H804" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="980" y="24" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Click 3</text>
+<rect x="812" y="36" width="336" height="176" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<path d="M836 112C852 44 942 86 1002 60S1136 50 1124 120S1038 204 962 192S830 170 836 112Z" fill="#edf2f6" stroke="#bdccd5" stroke-width="2"/>
+<circle cx="896" cy="116" r="32" fill="#79032b"/>
+<text x="896" y="124" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">20%</text>
+<circle cx="1002" cy="150" r="32" fill="#79032b"/>
+<text x="1002" y="158" font-size="21" fill="#fff" text-anchor="middle" font-weight="700">45%</text>
+<circle cx="1074" cy="104" r="32" fill="#ffc039"/>
+<text x="1074" y="112" font-size="21" fill="#182637" text-anchor="middle" font-weight="700">70%</text>
+</svg>

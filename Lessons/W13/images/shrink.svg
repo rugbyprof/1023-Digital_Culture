@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 324" width="1168" height="324" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A sentence becomes a slide</title><desc id="d">The sentence is: In 2007, a phone company in Kenya started a service called M-PESA, which works a lot like an account, but the company is not a bank. The slide keeps: It started in 2007. A phone company, not a bank. The rest is said out loud.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="324" fill="#fff"/>
+<rect x="20" y="10" width="1128" height="92" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="584" y="47" font-size="24" fill="#182637" text-anchor="middle">In <tspan font-weight="700" fill="#79032b">2007</tspan>, <tspan font-weight="700" fill="#79032b">a phone company</tspan> in Kenya started a service called M-PESA,</text>
+<text x="584" y="81" font-size="24" fill="#182637" text-anchor="middle">which works a lot like an account, but the company is <tspan font-weight="700" fill="#79032b">not a bank</tspan>.</text>
+<path d="M300 108V152" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<path d="M868 108V152" fill="none" stroke="#455968" stroke-width="4" marker-end="url(#g)"/>
+<text x="300" y="182" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">On the slide</text>
+<rect x="20" y="196" width="560" height="116" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="300" y="240" font-size="28" fill="#79032b" text-anchor="middle" font-weight="700">It started in 2007</text>
+<text x="300" y="282" font-size="24" fill="#182637" text-anchor="middle" font-weight="400">A phone company, not a bank</text>
+<text x="868" y="182" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Out loud</text>
+<rect x="588" y="196" width="560" height="116" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="868" y="240" font-size="24" fill="#182637" text-anchor="middle" font-weight="400">Everything else, in your</text>
+<text x="868" y="274" font-size="24" fill="#182637" text-anchor="middle" font-weight="400">own words</text>
+</svg>

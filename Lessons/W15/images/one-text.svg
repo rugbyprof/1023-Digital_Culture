@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 364" width="1168" height="364" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">One text message, the whole course</title><desc id="d">Send 20 dollars to Mom. Week 1, Bytes: the message is 0s and 1s. Week 2, History: a computer in a pocket. Week 3 to 7, Python: is there enough money?. Week 9, Culture: why you're sending it. Week 10, Security: is it really from Mom?. Week 11, Big data: millions of these a day.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="364" fill="#fff"/>
+<rect x="334" y="8" width="500" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="584" y="54" font-size="32" fill="#79032b" text-anchor="middle" font-weight="700">"Send $20 to Mom"</text>
+<rect x="20" y="124" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="34" y="150" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Week 1</text>
+<text x="194" y="180" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Bytes</text>
+<text x="194" y="212" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">the message is 0s and 1s</text>
+<rect x="410" y="124" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="424" y="150" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Week 2</text>
+<text x="584" y="180" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">History</text>
+<text x="584" y="212" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">a computer in a pocket</text>
+<rect x="800" y="124" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="814" y="150" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Weeks 3 to 7</text>
+<text x="974" y="180" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Python</text>
+<text x="974" y="212" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">is there enough money?</text>
+<rect x="20" y="246" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="34" y="272" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Week 9</text>
+<text x="194" y="302" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Culture</text>
+<text x="194" y="334" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">why you're sending it</text>
+<rect x="410" y="246" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="424" y="272" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Week 10</text>
+<text x="584" y="302" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Security</text>
+<text x="584" y="334" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">is it really from Mom?</text>
+<rect x="800" y="246" width="348" height="106" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="814" y="272" font-size="17" fill="#455968" text-anchor="start" font-weight="700">Week 11</text>
+<text x="974" y="302" font-size="27" fill="#79032b" text-anchor="middle" font-weight="700">Big data</text>
+<text x="974" y="334" font-size="20" fill="#182637" text-anchor="middle" font-weight="400">millions of these a day</text>
+<path d="M194 102H974" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M584 80V102" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M194 100V122" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M584 100V122" fill="none" stroke="#455968" stroke-width="4"/>
+<path d="M974 100V122" fill="none" stroke="#455968" stroke-width="4"/>
+</svg>

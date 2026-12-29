@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 256" width="1168" height="256" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Sort the notes into piles</title><desc id="d">Eight notes in four piles. How it works: A shop takes the cash, Any phone can do it. Why there: Family lives far away, "Send money home". What changed: 27% to 85%, 194,000 families. The other side: 7 in 10 saw a scam, 14% lost money. Two notes are left out: the first phone, 1876, and bigger screens.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="256" fill="#fff"/>
+<text x="124" y="28" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">How it works</text>
+<rect x="20" y="46" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="124" y="90" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">A shop takes the cash</text>
+<rect x="20" y="134" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="124" y="178" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">Any phone can do it</text>
+<text x="352" y="28" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">Why there</text>
+<rect x="248" y="46" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="352" y="90" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">Family lives far away</text>
+<rect x="248" y="134" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="352" y="178" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">"Send money home"</text>
+<text x="580" y="28" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">What changed</text>
+<rect x="476" y="46" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="580" y="90" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">27% to 85%</text>
+<rect x="476" y="134" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="580" y="178" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">194,000 families</text>
+<text x="808" y="28" font-size="23" fill="#79032b" text-anchor="middle" font-weight="700">The other side</text>
+<rect x="704" y="46" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="808" y="90" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">7 in 10 saw a scam</text>
+<rect x="704" y="134" width="208" height="72" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="808" y="178" font-size="19" fill="#182637" text-anchor="middle" font-weight="400">14% lost money</text>
+<path d="M930 14V240" fill="none" stroke="#bdccd5" stroke-width="4"/>
+<text x="1050" y="28" font-size="23" fill="#455968" text-anchor="middle" font-weight="700">Out</text>
+<rect x="946" y="46" width="202" height="72" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1047" y="90" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">First phone: 1876</text>
+<rect x="946" y="134" width="202" height="72" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="1047" y="178" font-size="19" fill="#455968" text-anchor="middle" font-weight="400">Bigger screens</text>
+</svg>

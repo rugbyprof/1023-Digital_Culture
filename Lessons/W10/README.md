@@ -8,7 +8,7 @@ You'll choose a technology, find out how people use it and why, and teach the cl
 
 ![Week 10, post your topic on D2L. Week 13, upload your slides. Week 14, post your video. Week 15, comment on two.](./images/weeks.svg)
 
-Exact due dates are in D2L.
+Exact due dates are in D2L. Each of the last three steps has its own lesson, with more help: [build your slides](../W13/README.md), [record your video](../W14/README.md), and [watch and respond](../W15/README.md). Week 13 also has a finished sample, and a file to start from.
 
 **Also in week 10:** the [Cybersecurity lesson](./Cybersecurity/README.md), which is on Test 3.
 
@@ -38,6 +38,10 @@ Most first ideas are too big. Add a **place**, a **group**, or a **time**, and m
 
 ![Phones is a whole library. Money on phones is still a whole book. Money on phones in Kenya is getting there. Why did it catch on in Kenya fits in 5 to 10 minutes.](./images/narrow.svg)
 
+### Need an idea?
+
+The [topic list](./TOPICS.md) has 29 to choose from, each with two questions. Number 30 is your own idea.
+
 ### The ten-minute test
 
 1. Can you find three good sources?
@@ -50,6 +54,7 @@ Most first ideas are too big. Add a **place**, a **group**, or a **time**, and m
 Read the other posts first, so you don't pick the same thing.
 
 ```text
+Code (like 05A, or 30 for your own idea):
 Topic:
 Question:
 How culture comes into it:

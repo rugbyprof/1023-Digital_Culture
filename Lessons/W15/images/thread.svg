@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 264" width="1168" height="264" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">A real conversation</title><desc id="d">You: What happens if you lose your phone? The presenter: Your money is in your account, not in the phone. You: So it's more like a bank card than like cash?</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="264" fill="#fff"/>
+<rect x="20" y="8" width="668" height="70" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="40" y="34" font-size="17" fill="#455968" text-anchor="start" font-weight="700">You</text>
+<text x="40" y="62" font-size="23" fill="#182637" text-anchor="start" font-weight="400">What happens if you lose your phone?</text>
+<rect x="250" y="92" width="668" height="70" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
+<text x="270" y="118" font-size="17" fill="#455968" text-anchor="start" font-weight="700">The presenter</text>
+<text x="270" y="146" font-size="23" fill="#182637" text-anchor="start" font-weight="400">Your money is in your account, not in the phone.</text>
+<rect x="480" y="176" width="668" height="70" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
+<text x="500" y="202" font-size="17" fill="#455968" text-anchor="start" font-weight="700">You</text>
+<text x="500" y="230" font-size="23" fill="#182637" text-anchor="start" font-weight="400">So it's more like a bank card than like cash?</text>
+</svg>

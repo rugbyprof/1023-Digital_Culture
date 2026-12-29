@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 284" width="1168" height="284" role="img" aria-labelledby="t d" font-family="Arial, 'Liberation Sans', sans-serif">
+<title id="t">Credit goes in two places</title><desc id="d">Under the photo: Photo, Fiona Graham, CC BY-SA 2.0. On the last slide: the title of the photo, Fiona Graham, CC BY-SA 2.0, Wikimedia Commons.</desc>
+<defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
+<rect width="1168" height="284" fill="#fff"/>
+<text x="290" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">Under the photo</text>
+<text x="878" y="26" font-size="21" fill="#455968" text-anchor="middle" font-weight="700">On the last slide</text>
+<rect x="20" y="40" width="540" height="230" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="60" y="58" width="460" height="150" fill="#edf2f6"/>
+<path d="M60 208L200 110L290 170L380 96L520 208Z" fill="#79032b"/>
+<circle cx="130" cy="96" r="20" fill="#ffc039"/>
+<text x="60" y="246" font-size="21" fill="#182637" text-anchor="start" font-weight="400">Photo: Fiona Graham, CC BY-SA 2.0</text>
+<rect x="608" y="40" width="540" height="230" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<text x="632" y="80" font-size="26" fill="#79032b" text-anchor="start" font-weight="700">References</text>
+<text x="632" y="124" font-size="22" fill="#182637" text-anchor="start" font-weight="400">"M-PESA mobile money and Equity</text>
+<text x="632" y="158" font-size="22" fill="#182637" text-anchor="start" font-weight="400">agent, Nairobi, Kenya," Fiona Graham,</text>
+<text x="632" y="192" font-size="22" fill="#182637" text-anchor="start" font-weight="400">CC BY-SA 2.0, Wikimedia Commons.</text>
+</svg>

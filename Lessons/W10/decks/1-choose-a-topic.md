@@ -83,16 +83,18 @@ Add a **place**, a **group**, or a **time**. Then turn it into a **question**.
 
 ## Need an idea?
 
-- Why do some places send **voice messages** instead of texts?
-- Can an **emoji** mean something different somewhere else?
-- How do **grandparents** and grandchildren stay close online?
-- What happens to a small **language** when phones don't have it?
-- How do people **pay** when nobody has a bank?
-- What happens to your **accounts** when you die?
-- How does a **religion** use an app?
-- Who gets **left out** when everything moves online?
+There are **29** on the topic list, with two questions each. A few of them:
 
-<!-- These are starting points, and each one still needs a place or a group. Students from other countries, or with family in them, often have the best topics. Invite that, but don't put anybody on the spot. -->
+- **Money and daily life:** Who pays for dinner?
+- **Privacy:** Was my phone listening to me?
+- **Feeds and design:** Do streaks help us, or boss us around?
+- **Language and humor:** Is "OK." an angry text?
+- **AI and trust:** Can a chatbot be a friend?
+- **Games, work, community:** Where do friends hang out after school?
+
+**Number 30 is your own idea.** Those are often the best ones.
+
+<!-- The list is TOPICS.md, on the lesson page. Each topic has an A and a B, so two people can share a topic if they answer different questions. Students from other countries, or with family in them, often have the best ideas of their own. Invite that, but don't put anybody on the spot. -->
 
 ---
 
@@ -115,6 +117,7 @@ Four yeses? **Post it.** If not, change it now, while it's easy.
 
 **Read the other posts first**, so you don't pick the same thing.
 
+> **Code:** 30, my own idea
 > **Topic:** Sending money by phone in Kenya
 > **Question:** Why did it catch on there?
 > **Culture:** People work in the city, and support family back home.
@@ -123,7 +126,7 @@ Four yeses? **Post it.** If not, change it now, while it's easy.
 
 Somebody has your topic? Change the **place**, the **group**, or the **question**.
 
-<!-- The assignment only asks for the topic. The extra lines take five minutes, and they show who's going to have trouble. Two people can both do emoji, if one does Japan and the other does grandparents. -->
+<!-- The assignment only asks for the topic. The extra lines take five minutes, and they show who's going to have trouble. The code is the number and letter from the topic list. Two people can both do emoji, if one does Japan and the other does grandparents. -->
 
 ---
 
@@ -179,6 +182,7 @@ Class appropriate, please. If in doubt, leave it **out**.
 - A **technology**, some **people**, and their **culture**.
 - Make it **small**, and make it a **question**.
 - Check for **sources** before you post.
+- Use the **topic list**, or your own idea.
 - **Read** the board first.
 
 Next: finding good sources, and building your **slides**.
