@@ -278,7 +278,7 @@ for i in range(1, 3):            # each row
 
 ## Program 3
 
-The assignment is in [CMPS_1023_Program_3,_Fall_23.pdf](<./CMPS_1023_Program_3,_Fall_23.pdf>). Build it one step at a time, and get each step working before the next:
+The assignment is in [1023_Program_3_Spring_27.pdf](./1023_Program_3_Spring_27.pdf). Build it one step at a time, and get each step working before the next:
 
 1. Read a sentence, and print each word on its own line.
 2. Count the words.

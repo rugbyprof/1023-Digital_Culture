@@ -16,7 +16,7 @@ You don't need any programming for this lesson. Two short example programs use w
 
 **Studying for Test 3?** The [topic list](../W12/CMPS_1023_Test_3_Topic_List.pdf) asks for the four Vs (part 1), and how big data is used (part 2).
 
-**Also this week:** the [Excel lesson](./Excel/README.md), the [Excel assignment](./Excel_Assignment_Sum_22.pdf), and the [Eleven Tips](./Big_Data_Tips_Summary-Copy.pdf) handout.
+**Also this week:** the [Excel lesson](./Excel/README.md), the [Excel assignment](./1023_Excel_Assignment_Spring_27.pdf), and the [Eleven Tips](./Big_Data_Tips_Summary-Copy.pdf) handout.
 
 After this lesson you should be able to:
 

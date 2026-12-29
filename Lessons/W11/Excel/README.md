@@ -4,7 +4,7 @@
 
 A spreadsheet is a grid that does the math for you. When one number changes, everything that depends on it changes too.
 
-This goes with the [Big Data](../README.md) lesson. You'll need it for the [Excel assignment](../Excel_Assignment_Sum_22.pdf) and for Test 3.
+This goes with the [Big Data](../README.md) lesson. You'll need it for the [Excel assignment](../1023_Excel_Assignment_Spring_27.pdf) and for Test 3.
 
 ## The slides
 
