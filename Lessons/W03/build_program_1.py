@@ -83,3 +83,9 @@ for i,(label,points) in enumerate(rows):
 yy=top-rh*(len(rows)+2); c.setFillColor(colors.HexColor('#EEE7EA')); c.rect(x,yy,width,rh,fill=1,stroke=0)
 text(x+10,yy+10,'Total',10,'Helvetica-Bold'); c.setFont('Helvetica-Bold',10); c.drawRightString(550,yy+10,'100')
 c.save()
+
+# Add the accessibility tags. Needs: pip install pikepdf pdfplumber
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tag_pdfs import tag
+tag(OUT)

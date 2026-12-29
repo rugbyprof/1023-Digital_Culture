@@ -114,3 +114,10 @@ def expand_graphics(pages):
 
 build('Giant_Brains_Video_Handout_Spring_27.pdf', 'Giant Brains', 'Guided viewing notes • Machine That Changed the World, Episode 1', expand_graphics(giant_pages))
 build('Inventing_the_Future_Video_Handout_Spring_27.pdf', 'Inventing the Future', 'Guided viewing notes • Machine That Changed the World, Episode 2', expand_graphics(future_pages))
+
+# Add the accessibility tags. Needs: pip install pikepdf pdfplumber
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tag_pdfs import tag
+for name in ('Giant_Brains', 'Inventing_the_Future'):
+    tag(f'{OUT}{name}_Video_Handout_Spring_27.pdf')

@@ -143,3 +143,7 @@ c.setFillColor(MUTED)
 c.setFont('Helvetica', 8)
 c.drawRightString(570, 25, '1')
 c.save()
+
+# Add the accessibility tags. Needs: pip install pikepdf pdfplumber
+from tag_pdfs import tag
+tag(OUT)

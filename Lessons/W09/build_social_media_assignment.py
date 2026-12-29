@@ -116,3 +116,9 @@ yy=top-rh*(len(rows)+2); c.setFillColor(colors.HexColor('#EEE7EA')); c.rect(x,yy
 text(x+10,yy+8,'Total',10,'Helvetica-Bold'); c.drawRightString(554,yy+8,'100')
 print('page 2 ends at', yy); assert yy > 35
 c.save()
+
+# Add the accessibility tags. Needs: pip install pikepdf pdfplumber
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tag_pdfs import tag
+tag(OUT)
