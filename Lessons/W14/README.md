@@ -90,7 +90,7 @@ The 5 million is only an example. Yours could be bigger or smaller. If it's too 
 
 1. 410 seconds, which is 6 minutes and 50 seconds. Yes.
 2. For example: "40, 67, four years." Numbers are fine on a card.
-3. 180. Six minutes is 360 seconds. 360 × 4 million is 1,440 million bits, and 1,440 ÷ 8 = 180.
+3. 180\. Six minutes is 360 seconds. 360 × 4 million is 1,440 million bits, and 1,440 ÷ 8 = 180.
 4. You were talking while the slide changed. No. Clear slide 4, and record only that one.
 5. Change it from Private to Unlisted.
 

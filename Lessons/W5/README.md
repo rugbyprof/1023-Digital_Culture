@@ -197,11 +197,11 @@ Match each one with **Babbage**, **Lovelace**, **von Neumann**, **universal mach
 <details>
 <summary>Answers: conversions and history</summary>
 
-1. 57. That's 32 + 16 + 8 + 1.
-2. 111010. That's 32 + 16 + 8 + 2.
+1. 57\. That's 32 + 16 + 8 + 1.
+2. 111010\. That's 32 + 16 + 8 + 2.
 3. 5F. The groups are 0101 and 1111.
-4. 10110100. B is 1011, and 4 is 0100.
-5. 78. That's 4 × 16 + 14.
+4. 10110100\. B is 1011, and 4 is 0100.
+5. 78\. That's 4 × 16 + 14.
 6. BD. 189 ÷ 16 is 11, which is B, with 13 left over, which is D.
 7. UNIVAC
 8. von Neumann

@@ -218,7 +218,7 @@ Do it on paper first. Then check your answers.
 <details>
 <summary>Answers: Excel</summary>
 
-11. 16. That's four columns by four rows.
+11. 16\. That's four columns by four rows.
 12. `=F6*$A$1`
 13. `=F10-G10`
 14. 30, 0, 12, and 6. If A4 were empty, the average would be 7.5, because there would be only four numbers.

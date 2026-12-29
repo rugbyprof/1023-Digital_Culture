@@ -141,7 +141,7 @@ The [Social Media Assignment](../1023_Social_Media_Assignment_Spring_27.pdf) has
 
 1. The student's page. It isn't about size. People can answer back and connect with each other, and anyone can start one.
 2. The friend's photo. It gets 1 point, and everything else gets 0.
-3. 32. It doubles every time: 2, 4, 8, 16, 32.
+3. 32\. It doubles every time: 2, 4, 8, 16, 32.
 4. a. Find better coverage. b. Stop. c. Trace. d. Investigate the source.
 5. Anyone who can see it can take a screenshot. The company can see it, too.
 6. One person isn't evidence about everybody, and other things may have changed at the same time. In the experiment, people felt a little better on average, but it wasn't a big change, and not everyone is average.

@@ -220,7 +220,7 @@ Open one, paste it into any editor, and run it. Then change something.
 3. `11 10`. Changing `a` doesn't change `b`.
 4. `age` is text, so adding 1 gives a `TypeError`. Use `age = int(input("Age: "))`, and it prints 21.
 5. 4, 5, 3, and 11.0. The last one is a float because of the `/`.
-6. 2. It goes 20, then 14, then the remainder of 14 divided by 4.
+6. 2\. It goes 20, then 14, then the remainder of 14 divided by 4.
 7. One way:
 
    ```python

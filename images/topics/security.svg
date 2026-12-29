@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="720" height="480" role="img" aria-labelledby="t">
+<title id="t">A shield with a padlock on it</title>
+<path d="M46 84C70 26 150 34 206 26S330 46 336 112S300 214 214 214S96 226 56 190S28 126 46 84Z" fill="#FCEBCB"/>
+<ellipse cx="180" cy="126" rx="164" ry="58" transform="rotate(-14 180 126)" fill="none" stroke="#F2A900" stroke-width="5"/>
+<path d="M180 26L262 54V112Q262 178 180 216Q98 178 98 112V54Z" fill="#850027" stroke="#850027" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M180 44L246 66V112Q246 164 180 197Q114 164 114 112V66Z" fill="#FFF3DC" stroke="#FFF3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M156 112V94A24 24 0 0 1 204 94V112" fill="none" stroke="#850027" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="110" width="76" height="58" rx="9" fill="#F2A900" stroke="#850027" stroke-width="6"/><circle cx="180" cy="133" r="8" fill="#850027" stroke="#850027" stroke-width="0"/><path d="M180 136V150" fill="none" stroke="#850027" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 39Q40.72 53.28 55 56Q40.72 58.72 38 73Q35.28 58.72 21 56Q35.28 53.28 38 39Z" fill="#F2A900"/><path d="M318 20Q321.2 36.8 338 40Q321.2 43.2 318 60Q314.8 43.2 298 40Q314.8 36.8 318 20Z" fill="#F2A900"/><path d="M326 183Q328.08 193.92 339 196Q328.08 198.08 326 209Q323.92 198.08 313 196Q323.92 193.92 326 183Z" fill="#F2A900"/>
+</svg>

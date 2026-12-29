@@ -96,7 +96,7 @@ Then read the code. Could you have read it in January?
 1. For example: "I didn't know a phone company could do a bank's job. The slide with three steps made it clear. If the shop runs out of cash, what do people do?"
 2. For example: "I thought most people had stopped using cash. Who still uses it, and why?"
 3. 0100 1000, and 48.
-4. 70. Sending a negative amount **adds** money. Check that the amount is more than 0, too: `if amount > 0 and amount <= balance:`
+4. 70\. Sending a negative amount **adds** money. Check that the amount is more than 0, too: `if amount > 0 and amount <= balance:`
 5. Call her old number, or ask something only she would know. Don't send anything yet.
 
 </details>
