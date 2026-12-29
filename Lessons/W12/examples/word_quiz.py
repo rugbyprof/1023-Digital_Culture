@@ -71,7 +71,7 @@ for word, group in questions:
         print("  ", i + 1, choices[i])
 
     answer = input("Number: ").strip()
-    if answer == str(choices.index(word) + 1):
+    if answer.lower() == str(choices.index(word) + 1).lower():
         print("Right!")
         score += 1
     else:
