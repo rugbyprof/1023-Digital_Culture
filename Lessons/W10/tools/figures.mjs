@@ -58,7 +58,7 @@ const line = (d, c = GRAY) => `<path d="${d}" fill="none" stroke="${c}" stroke-w
   let s = '';
   cells.forEach(([n, a, b], i) => {
     const x = 20 + (i % 5) * 228, y = 10 + Math.floor(i / 5) * 146, fixed = [0, 1, 9].includes(i);
-    s += box(x, y, 212, 128, fixed ? GOLD : PALE) + text(x + 14, y + 30, n, 20, GRAY, 'start') + text(x + 106, y + 72, a, 24, WINE) + text(x + 106, y + 102, b, 18, INK, 'middle', 400);
+    s += box(x, y, 212, 128, fixed ? GOLD : PALE) + text(x + 14, y + 30, n, 20, fixed ? INK : GRAY, 'start') + text(x + 106, y + 72, a, 24, WINE) + text(x + 106, y + 102, b, 18, INK, 'middle', 400);
   });
   save('ten', 296, 'A plan for ten slides', cells.map(([n, a, b]) => `${n}: ${a}, ${b}.`).join(' '), s);
 }

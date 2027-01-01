@@ -2,19 +2,19 @@
 //
 //   npm run figures
 //
-// Gold is what's happening now. Faded lines are skipped.
+// Gold is what's happening now. Slanted blue lines are skipped.
 import {writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
 const images = fileURLToPath(new URL('../images/', import.meta.url));
-const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', PALE = '#edf2f6', NIGHT = '#0d1117';
+const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', BLUE = '#024f7b', PALE = '#edf2f6', NIGHT = '#0d1117';
 const W = 1168, MONO = "Menlo, Consolas, 'Liberation Mono', monospace";
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const text = (x, y, s, size = 22, fill = INK, anchor = 'middle', weight = 700) =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-weight="${weight}">${esc(s)}</text>\n`;
-const code = (x, y, s, size = 25, fill = INK, anchor = 'start') =>
-  `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-family="${MONO}" xml:space="preserve">${esc(s)}</text>\n`;
+const code = (x, y, s, size = 25, fill = INK, anchor = 'start', slant = false) =>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-family="${MONO}"${slant ? ' font-style="italic"' : ''} xml:space="preserve">${esc(s)}</text>\n`;
 const box = (x, y, w, h, fill = PALE, stroke = INK) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke="${stroke}" stroke-width="2"/>\n`;
 const arrow = (d, color = GRAY) =>
@@ -44,7 +44,7 @@ function trace(name, lines, steps) {
     lines.forEach((l, k) => {
       const y = 76 + k * gap;
       if (k === line) s += `<rect x="20" y="${y - 29}" width="540" height="40" fill="${GOLD}"/>\n`;
-      s += code(36, y, l, 22, skip.includes(k) ? '#a3b0ba' : INK);
+      s += code(36, y, l, 22, skip.includes(k) ? BLUE : INK, 'start', skip.includes(k));
       if (k in tests) s += mark(462, y - 24, tests[k]);
     });
     Object.entries(vars).forEach(([k, v], j) => {

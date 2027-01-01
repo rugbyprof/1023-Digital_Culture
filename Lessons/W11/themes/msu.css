@@ -1,12 +1,15 @@
 /* @theme msu */
 @import 'default';
 
-/* Change the three brand colors here. All measurements target 1280 x 720. */
+/* Change the brand colors here. All measurements target 1280 x 720.
+   For ADA, text needs a contrast of at least 4.5 to 1 with what is behind it.
+   Blue is for table headings, links, and what is off or skipped in a figure. */
 section {
   --wine: #79032b;
   --gold: #ffc039;
   --ink: #182637;
   --gray: #455968;
+  --blue: #024f7b;
   --paper: #fff;
   font-family: Arial, "Liberation Sans", sans-serif;
   font-size: 30px;
@@ -26,6 +29,7 @@ section p { margin: 10px 0; }
 section p:has(>img:only-child) { text-align:center; line-height:0; }
 section img { display:inline-block; max-width:100%; background:transparent; }
 section strong { color:var(--wine); }
+section a { color:var(--blue); }
 section blockquote { margin:22px 0 0; border-left:7px solid var(--gold); color:var(--ink); padding:0 0 0 22px; font-weight:600; }
 section blockquote::before, section blockquote::after { display:none; }
 section pre { font-size:25px; line-height:1.35; padding:20px 24px; background:#f2f5f8; color:#182637; border:none; }
@@ -35,13 +39,15 @@ section footer {left:56px;}
 section::after {right:56px; content:attr(data-marpit-pagination) " / " attr(data-marpit-pagination-total);}
 section table { display:table; width:100%; font-size:26px; margin:15px 0 24px; border-collapse:collapse; }
 section table th, section table td { border:0; padding:15px 16px; text-align:left; }
-section table th { background:var(--ink); color:white; font-size:23px; }
+section table th { background:var(--blue); color:white; font-size:23px; }
 section table tr {background:white; border:none; border-bottom:1px solid #bdccd5;}
 section table tr:nth-child(2n) { background:#edf2f6; }
 section.dark, section.title, section.cover { background:#0d1117; color:#fdfaf5; }
 section.dark h1, section.dark h2, section.dark h3, section.title h1, section.title h2, section.cover h1 {color:#fffaf3;}
 section.dark strong, section.title strong, section.cover p, section.title h3 {color:var(--gold);}
-section.dark footer, section.dark::after, section.dark blockquote {color:#d5dce6;}
+section.dark a, section.title a, section.cover a {color:var(--gold);}
+section.dark table a {color:var(--blue);}
+section.dark footer, section.dark::after, section.dark blockquote, section.title footer, section.title::after, section.cover footer, section.cover::after {color:#d5dce6;}
 section.dark table {color:var(--ink);}
 section.dark table strong {color:var(--wine);}
 section.title h1 {font-size:78px; max-width:1100px; margin:18px 0 24px;}

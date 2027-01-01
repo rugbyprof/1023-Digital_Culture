@@ -2,19 +2,19 @@
 //
 //   npm run figures
 //
-// Gold is what's happening now.
+// Gold is what's happening now. Blue is skipped, or left out.
 import {writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
 const images = fileURLToPath(new URL('../images/', import.meta.url));
-const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', PALE = '#edf2f6', NIGHT = '#0d1117';
+const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', BLUE = '#024f7b', PALE = '#edf2f6', NIGHT = '#0d1117';
 const W = 1168, MONO = "Menlo, Consolas, 'Liberation Mono', monospace";
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const text = (x, y, s, size = 22, fill = INK, anchor = 'middle', weight = 700) =>
   `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-weight="${weight}">${esc(s)}</text>\n`;
-const code = (x, y, s, size = 25, fill = INK, anchor = 'start') =>
-  `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-family="${MONO}" xml:space="preserve">${esc(s)}</text>\n`;
+const code = (x, y, s, size = 25, fill = INK, anchor = 'start', slant = false) =>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}" font-family="${MONO}"${slant ? ' font-style="italic"' : ''} xml:space="preserve">${esc(s)}</text>\n`;
 const box = (x, y, w, h, fill = PALE, stroke = INK) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke="${stroke}" stroke-width="2"/>\n`;
 const arrow = (d, color = GRAY) =>
@@ -44,7 +44,7 @@ function trace(name, lines, steps) {
     lines.forEach((l, k) => {
       const y = 76 + k * gap;
       if (k === line) s += `<rect x="20" y="${y - 29}" width="540" height="40" fill="${GOLD}"/>\n`;
-      s += code(36, y, l, 22, skip.includes(k) ? '#a3b0ba' : INK);
+      s += code(36, y, l, 22, skip.includes(k) ? BLUE : INK, 'start', skip.includes(k));
       if (k in tests) s += mark(462, y - 24, tests[k]);
     });
     Object.entries(vars).forEach(([k, v], j) => {
@@ -127,7 +127,7 @@ const line = d => `<path d="${d}" fill="none" stroke="${GRAY}" stroke-width="4"/
     for (let n = 0; n <= 10; n++) {
       const x = 330 + n * 74, on = n >= a && n < b && (n - a) % c === 0;
       s += `<rect x="${x}" y="${y}" width="64" height="58" rx="6" fill="${on ? GOLD : '#fff'}" stroke="${n === b ? WINE : on ? INK : '#c9d3da'}" stroke-width="${n === b ? 3 : 2}"${n === b ? ' stroke-dasharray="7 5"' : ''}/>\n`;
-      s += text(x + 32, y + 38, n, 23, on ? INK : n === b ? WINE : '#a3b0ba');
+      s += text(x + 32, y + 38, n, 23, on ? INK : n === b ? WINE : BLUE, 'middle', on || n === b ? 700 : 400);
     }
   });
   save('range', 240, 'Three ways to use range', 'range(5) gives 0, 1, 2, 3, 4. range(2, 6) gives 2, 3, 4, 5. range(1, 10, 3) gives 1, 4, 7. The end number is never included.', s);

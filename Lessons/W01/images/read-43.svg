@@ -32,11 +32,11 @@
 <rect x="210" y="178" width="140" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
 <text x="280" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">32</text>
 <rect x="360" y="178" width="140" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
-<text x="430" y="223" font-size="26" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<text x="430" y="223" font-size="26" fill="#024f7b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
 <rect x="510" y="178" width="140" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
 <text x="580" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">8</text>
 <rect x="660" y="178" width="140" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
-<text x="730" y="223" font-size="26" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<text x="730" y="223" font-size="26" fill="#024f7b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
 <rect x="810" y="178" width="140" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
 <text x="880" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">2</text>
 <rect x="960" y="178" width="140" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>

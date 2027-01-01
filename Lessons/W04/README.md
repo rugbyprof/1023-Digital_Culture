@@ -14,7 +14,7 @@ You should already know [last week's lesson](../W03/README.md): printing, variab
 | 2 | [Making decisions](#2-making-decisions) | [HTML](./decks/2-if-statements.html) · [PDF](./decks/2-if-statements.pdf) · [source](./decks/2-if-statements.md) |
 | 3 | [Two questions at once](#3-two-questions-at-once) | [HTML](./decks/3-two-questions.html) · [PDF](./decks/3-two-questions.pdf) · [source](./decks/3-two-questions.md) |
 
-Some slides step through a program one line at a time. Use the arrow keys to go forward or back. **Gold** is the line running now, and **faded** lines are the ones Python skips.
+Some slides step through a program one line at a time. Use the arrow keys to go forward or back. **Gold** is the line running now, and **slanted blue** lines are the ones Python skips.
 
 After this lesson you should be able to:
 

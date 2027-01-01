@@ -2,10 +2,10 @@
 <title id="t">Cards worth 16, 8, 4, 2, and 1</title><desc id="d">The 8, 4, and 1 cards are face up, and show 13 dots. The 16 and 2 cards are face down. In binary that is 01101.</desc>
 <defs><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#79032b"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#455968"/></marker></defs>
 <rect width="1168" height="284" fill="#fff"/>
-<rect x="44" y="10" width="200" height="170" rx="6" fill="#182637" stroke="#182637" stroke-width="2"/>
-<text x="144" y="216" font-size="26" fill="#8a99a5" text-anchor="middle" font-weight="700">16</text>
-<text x="144" y="266" font-size="38" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
-<rect x="264" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="44" y="10" width="200" height="170" rx="6" fill="#024f7b" stroke="#024f7b" stroke-width="2"/>
+<text x="144" y="216" font-size="26" fill="#024f7b" text-anchor="middle" font-weight="700">16</text>
+<text x="144" y="266" font-size="38" fill="#024f7b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<rect x="264" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#024f7b" stroke-width="2"/>
 <circle cx="304" cy="75" r="13" fill="#79032b"/>
 <circle cx="344" cy="75" r="13" fill="#79032b"/>
 <circle cx="384" cy="75" r="13" fill="#79032b"/>
@@ -14,20 +14,20 @@
 <circle cx="344" cy="115" r="13" fill="#79032b"/>
 <circle cx="384" cy="115" r="13" fill="#79032b"/>
 <circle cx="424" cy="115" r="13" fill="#79032b"/>
-<text x="364" y="216" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">8</text>
+<text x="364" y="216" font-size="26" fill="#79032b" text-anchor="middle" font-weight="700">8</text>
 <text x="364" y="266" font-size="38" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
-<rect x="484" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="484" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#024f7b" stroke-width="2"/>
 <circle cx="564" cy="75" r="13" fill="#79032b"/>
 <circle cx="604" cy="75" r="13" fill="#79032b"/>
 <circle cx="564" cy="115" r="13" fill="#79032b"/>
 <circle cx="604" cy="115" r="13" fill="#79032b"/>
-<text x="584" y="216" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">4</text>
+<text x="584" y="216" font-size="26" fill="#79032b" text-anchor="middle" font-weight="700">4</text>
 <text x="584" y="266" font-size="38" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
-<rect x="704" y="10" width="200" height="170" rx="6" fill="#182637" stroke="#182637" stroke-width="2"/>
-<text x="804" y="216" font-size="26" fill="#8a99a5" text-anchor="middle" font-weight="700">2</text>
-<text x="804" y="266" font-size="38" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
-<rect x="924" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#182637" stroke-width="2"/>
+<rect x="704" y="10" width="200" height="170" rx="6" fill="#024f7b" stroke="#024f7b" stroke-width="2"/>
+<text x="804" y="216" font-size="26" fill="#024f7b" text-anchor="middle" font-weight="700">2</text>
+<text x="804" y="266" font-size="38" fill="#024f7b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<rect x="924" y="10" width="200" height="170" rx="6" fill="#fff" stroke="#024f7b" stroke-width="2"/>
 <circle cx="1024" cy="95" r="13" fill="#79032b"/>
-<text x="1024" y="216" font-size="26" fill="#182637" text-anchor="middle" font-weight="700">1</text>
+<text x="1024" y="216" font-size="26" fill="#79032b" text-anchor="middle" font-weight="700">1</text>
 <text x="1024" y="266" font-size="38" fill="#79032b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
 </svg>

@@ -14,7 +14,7 @@
 <text x="36" y="196" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    if money:</text>
 <rect x="462" y="172" width="84" height="32" rx="16" fill="#fff" stroke="#79032b" stroke-width="2"/>
 <text x="504" y="195" font-size="19" fill="#79032b" text-anchor="middle" font-weight="700">False</text>
-<text x="36" y="236" font-size="22" fill="#a3b0ba" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">        print("Eat out")</text>
+<text x="36" y="236" font-size="22" fill="#024f7b" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-style="italic" xml:space="preserve">        print("Eat out")</text>
 <text x="36" y="276" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">    else:</text>
 <rect x="20" y="287" width="540" height="40" fill="#ffc039"/>
 <text x="36" y="316" font-size="22" fill="#182637" text-anchor="start" font-family="Menlo, Consolas, 'Liberation Mono', monospace" xml:space="preserve">        print("Eat at home")</text>

@@ -83,7 +83,7 @@ Python **skips** the indented line, and goes on with the rest.
 
 `print("Bye!")` isn't indented, so it isn't part of the `if`. It always runs.
 
-<!-- Gray lines are the ones Python passed over. -->
+<!-- Slanted blue lines are the ones Python passed over. -->
 
 ---
 

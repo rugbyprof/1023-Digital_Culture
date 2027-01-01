@@ -38,7 +38,7 @@ const line = (d, c = GRAY) => `<path d="${d}" fill="none" stroke="${c}" stroke-w
   let s = text(290, 26, 'A script', 21, GRAY) + text(878, 26, 'A card', 21, GRAY);
   s += box(20, 40, 540, 190, '#fff');
   ['"M-PESA was started in 2007 by a phone company', 'called Safaricom. It was made to work on basic', 'phones, and the company gave the SIM card away', 'for free. The slogan was three words long..."'].forEach((t, i) => { s += text(40, 84 + i * 34, t, 21, GRAY, 'start', 400); });
-  s += box(608, 40, 540, 190, GOLD) + text(632, 80, 'Slide 4', 21, GRAY, 'start') + text(878, 148, '2007 · basic · free', 42, WINE) + text(878, 198, 'You say the rest', 22, INK, 'middle', 400);
+  s += box(608, 40, 540, 190, GOLD) + text(632, 80, 'Slide 4', 21, INK, 'start') + text(878, 148, '2007 · basic · free', 42, WINE) + text(878, 198, 'You say the rest', 22, INK, 'middle', 400);
   save('three-words', 246, 'Three words, not a script', 'On the left, a script of four lines. On the right, a card for slide 4 with three words: 2007, basic, free. You say the rest.', s);
 }
 { // spending seven minutes
@@ -51,7 +51,7 @@ const line = (d, c = GRAY) => `<path d="${d}" fill="none" stroke="${c}" stroke-w
 { // four rounds
   const r = [['1', 'Alone', 'out loud, notes OK'], ['2', 'Timer', 'cards only'], ['3', 'Record it', 'watch one minute'], ['4', 'A person', 'or a pet']];
   let s = '';
-  r.forEach(([n, a, b], i) => { const x = 20 + i * 292; s += box(x, 10, 252, 130, i === 3 ? GOLD : PALE) + text(x + 126, 46, n, 24, GRAY) + text(x + 126, 84, a, 28, WINE) + text(x + 126, 116, b, 19, INK, 'middle', 400); if (i < 3) s += arrow(`M${x + 256} 75H${x + 286}`); });
+  r.forEach(([n, a, b], i) => { const x = 20 + i * 292; s += box(x, 10, 252, 130, i === 3 ? GOLD : PALE) + text(x + 126, 46, n, 24, i === 3 ? INK : GRAY) + text(x + 126, 84, a, 28, WINE) + text(x + 126, 116, b, 19, INK, 'middle', 400); if (i < 3) s += arrow(`M${x + 256} 75H${x + 286}`); });
   save('rounds', 154, 'Practice four times', r.map(([n, a, b]) => `${n}: ${a}, ${b}.`).join(' '), s);
 }
 { // when to change slides

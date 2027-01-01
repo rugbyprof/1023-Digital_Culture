@@ -2,12 +2,12 @@
 //
 //   npm run figures
 //
-// Gold is what's happening now. The numbers are worked out here, not typed in.
+// Gold is what's happening now. Blue is off, or worth nothing. The numbers are worked out here, not typed in.
 import {writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
 const images = fileURLToPath(new URL('../images/', import.meta.url));
-const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', PALE = '#edf2f6';
+const WINE = '#79032b', GOLD = '#ffc039', INK = '#182637', GRAY = '#455968', BLUE = '#024f7b', PALE = '#edf2f6';
 const W = 1168, MONO = "Menlo, Consolas, 'Liberation Mono', monospace";
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const hex = n => n.toString(16).toUpperCase();
@@ -48,7 +48,7 @@ function places(name, digits, base, show) {
     const hot = (show === 2 && r === 0) || (show >= 3 && r === 2);
     cells.forEach((c, i) => {
       const off = val[i] === 0 && r === 2;
-      s += box(x0 + i * cw, y, cw - 10, 68, hot && !off ? GOLD : r === 1 ? '#fff' : PALE) + code(x0 + i * cw + (cw - 10) / 2, y + 45, c, r === 1 ? 34 : 26, off ? '#8a99a5' : r === 1 ? WINE : INK);
+      s += box(x0 + i * cw, y, cw - 10, 68, hot && !off ? GOLD : r === 1 ? '#fff' : PALE) + code(x0 + i * cw + (cw - 10) / 2, y + 45, c, r === 1 ? 34 : 26, off ? BLUE : r === 1 ? WINE : INK);
     });
   });
   if (show >= 4) s += text(x0, 304, `${worth.map(commas).join(' + ')}  =  ${commas(total)}`, 34, WINE, 'start');
@@ -64,9 +64,9 @@ places('hex-f7b', 'F7B', 16, 4);
   let s = '';
   [16, 8, 4, 2, 1].forEach((v, i) => {
     const x = 44 + i * 220, cols = v === 16 ? 4 : v === 8 ? 4 : v === 1 ? 1 : 2, rows = v / cols, on = '01101'[i] === '1';
-    s += box(x, 10, 200, 170, on ? '#fff' : INK);
+    s += box(x, 10, 200, 170, on ? '#fff' : BLUE, BLUE);
     if (on) for (let k = 0; k < v; k++) s += `<circle cx="${x + 100 + (k % cols - (cols - 1) / 2) * 40}" cy="${95 + (Math.floor(k / cols) - (rows - 1) / 2) * 40}" r="13" fill="${WINE}"/>\n`;
-    s += text(x + 100, 216, v, 26, on ? INK : '#8a99a5') + code(x + 100, 266, on ? '1' : '0', 38, on ? WINE : '#8a99a5');
+    s += text(x + 100, 216, v, 26, on ? WINE : BLUE) + code(x + 100, 266, on ? '1' : '0', 38, on ? WINE : BLUE);
   });
   save('cards', 284, 'Cards worth 16, 8, 4, 2, and 1', 'The 8, 4, and 1 cards are face up, and show 13 dots. The 16 and 2 cards are face down. In binary that is 01101.', s);
 }

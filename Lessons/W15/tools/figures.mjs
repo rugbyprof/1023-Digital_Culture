@@ -43,7 +43,7 @@ const line = (d, c = GRAY) => `<path d="${d}" fill="none" stroke="${c}" stroke-w
 { // a real conversation
   const m = [[20, 'You', 'What happens if you lose your phone?', PALE], [250, 'The presenter', 'Your money is in your account, not in the phone.', GOLD], [480, 'You', 'So it\'s more like a bank card than like cash?', PALE]];
   let s = '';
-  m.forEach(([x, who, t, c], i) => { const y = 8 + i * 84; s += box(x, y, 668, 70, c) + text(x + 20, y + 26, who, 17, GRAY, 'start') + text(x + 20, y + 54, t, 23, INK, 'start', 400); });
+  m.forEach(([x, who, t, c], i) => { const y = 8 + i * 84; s += box(x, y, 668, 70, c) + text(x + 20, y + 26, who, 17, c === GOLD ? INK : GRAY, 'start') + text(x + 20, y + 54, t, 23, INK, 'start', 400); });
   save('thread', 264, 'A real conversation', m.map(([, w, t]) => `${w}: ${t}`).join(' '), s);
 }
 { // one text message, the whole course

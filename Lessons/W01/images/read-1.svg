@@ -26,7 +26,7 @@
 <rect x="390" y="178" width="170" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
 <text x="475" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">4</text>
 <rect x="570" y="178" width="170" height="68" rx="6" fill="#edf2f6" stroke="#182637" stroke-width="2"/>
-<text x="655" y="223" font-size="26" fill="#8a99a5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
+<text x="655" y="223" font-size="26" fill="#024f7b" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">0</text>
 <rect x="750" y="178" width="170" height="68" rx="6" fill="#ffc039" stroke="#182637" stroke-width="2"/>
 <text x="835" y="223" font-size="26" fill="#182637" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700" xml:space="preserve">1</text>
 </svg>
